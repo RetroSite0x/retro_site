@@ -160,7 +160,7 @@ export function BootIntro({ onComplete }: BootIntroProps) {
                   </div>
                 </div>
                 <div className={`${styles.nameRevealSubtitle} ${styles.active}`}>
-                  NLP Researcher | AI Engineer
+                  Researcher | AI Systems Builder
                 </div>
               </div>
             )}

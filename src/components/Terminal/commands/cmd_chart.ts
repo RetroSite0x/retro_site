@@ -56,9 +56,16 @@ function skillsChart(): string {
 
 function papersChart(): string {
   const data: [string, string][] = [
-    ['BENI Global 10', 'arXiv 2026'],
+    ['BENI Global 10', 'arXiv preprint 2026'],
+    ['Narrative indices review', 'SSRN 2026'],
+    ['CB-SentiLex', 'In revision'],
+    ['Inflation nowcasting', 'In revision'],
+    ['Smaller Teachers Win', 'Under review'],
+    ['Bangla cyberbullying', 'Under review'],
+    ['Topic modeling (BAPC)', 'Preparing submission'],
+    ['FinFact-BD', 'In preparation'],
     ['BENI v1.0', 'HuggingFace 2026'],
-    ['Thesis', 'JU 2024'],
+    ['Thesis', 'JU 2024 \u00b7 SAEC 2024'],
   ];
   const maxLen = Math.max(...data.map(([t]) => t.length));
   const lines = data.map(([title, venue]) => {

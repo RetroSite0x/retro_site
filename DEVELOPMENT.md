@@ -44,11 +44,12 @@ A portfolio for **Ann Naser Nabil** presented as a simulated retro UNIX workstat
 
 - **Name:** Ann Naser Nabil
 - **Location:** Dhaka, Bangladesh
-- **Roles (pick ONE canonical string — see defect FND-06):** `AI Engineer · Applied Data Scientist · NLP Researcher`
+- **Headline (canonical, matches glyphsmith.dev):** `Researcher and AI systems builder`
 - **Email:** ann.n.nabil@gmail.com
-- **Links:** GitHub `AnnNaserNabil`, LinkedIn `ann-naser-nabil`, website `nabil.iam.bd`, academic `Ann-Naser-Nabil.github.io`, Twitter/X `@ann_naser`, HuggingFace `AnnNaserNabil`, arXiv author search
-- **Education:** MS Economics, Jahangirnagar University (2024–2025); BS Economics, JU (2018–2024)
-- **Current role:** Automation Operation Specialist @ Khub Soja (Oct 2024–present)
+- **Links:** GitHub `nabil0x`, Glyphsmith `glyphsmith.dev`, Google Scholar, LinkedIn `ann-naser-nabil`, website `nabil.iam.bd`, academic `Ann-Naser-Nabil.github.io`, Twitter/X `@ann_naser`, HuggingFace `AnnNaserNabil`, arXiv author search
+- **Education:** MSc Economics, Jahangirnagar University (2024–present, completing); BSc Economics, JU (2018–2024)
+- **Current roles:** Lead Technical Architect @ Doshomik IELTS (2026–present) · AI Engineer @ B2G Soft · Research Operation Lead @ ResearchDen · Maintainer @ LILA Lab
+- **Past:** Automation Operation Specialist @ Khub Soja (Oct 2024–2026) · Data Science Intern @ Somikoron AI (Jan–Jul 2024, remote, NY, USA)
 - **Research:** Bangla NLP, economic narrative analysis (BENI), computational social science
 
 **Scripts (`package.json`):**

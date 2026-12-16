@@ -31,7 +31,8 @@ describe('heat vocabulary', () => {
     expect(by('institutional_quality_finance.md')?.status).toBe('Presented, SAEC 2024');
     expect(by('beni_v1.md')).toBeNull();
     const project = getNode(INITIAL_TREE, '/projects/automlbench')!;
-    expect(nodeStatus(project)).toEqual({ status: 'ACTIVE', heat: 'forged' });
+    expect(nodeStatus(project)).toEqual({ status: 'ON PYPI', heat: 'forged' });
+    expect(by('finfact_bd.md')?.status).toBe('In preparation');
   });
 });
 

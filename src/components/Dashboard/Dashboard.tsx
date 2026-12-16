@@ -88,7 +88,7 @@ export function Dashboard() {
             <li key={p.title} className={styles.paperItem}>
               <span className={styles.paperTitle}>{p.title}</span>
               <span className={styles.paperMeta}>
-                {p.venue} ({p.year})
+                {p.year ? `${p.venue} (${p.year})` : p.venue}
               </span>
             </li>
           ))}

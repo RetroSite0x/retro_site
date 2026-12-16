@@ -44,11 +44,16 @@ export const INITIAL_TREE: FSNode = {
 Name: Ann Naser Nabil
 Location: Dhaka, Bangladesh
 Research: Bangla NLP, Computational Social Science
-Education: MS Economics (Jahangirar University)
-           BS Economics (Jahangirnagar University)
-Work: Automation Engineer @ Khub Soja
-      Data Science Intern @ Somikoron AI
+Role: Researcher and AI Systems Builder
+Education: MSc Economics (in progress), Jahangirnagar University
+           BSc Economics (Jahangirnagar University)
+Work: Lead Technical Architect @ Doshomik IELTS
+      AI Engineer @ B2G Soft
+      Research Operation Lead @ ResearchDen
+      Maintainer @ LILA Lab
       Writer @ Prothom Alo, Earki
+Past: Automation Operation Specialist @ Khub Soja
+      Data Science Intern @ Somikoron AI
 Mission: NLP for low-resource languages + CSS
 Status: Online`,
               metadata: { size: 360, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
@@ -73,26 +78,43 @@ Research: Bangla NLP, Economic Narrative Analysis, CSS`,
               content: `RESUME
 ======
 Ann Naser Nabil
-AI Engineer | Applied Data Scientist | NLP Researcher
+Researcher and AI Systems Builder
 ann.n.nabil@gmail.com
 
 EXPERIENCE
-- Automation Operation Specialist @ Khub Soja (Oct 2024-Present)
+- Lead Technical Architect @ Doshomik IELTS (2026-Present)
+  Built the first version end to end; MVP launched
+- AI Engineer @ B2G Soft (Present)
+- Research Operation Lead @ ResearchDen (Present)
+  Bangla NLP, with the ResearchDen team
+- Maintainer @ LILA Lab (Present)
+- Automation Operation Specialist @ Khub Soja (Oct 2024-2026)
   Built 20+ n8n automation workflows, 10+ API integrations
-- Data Science Intern @ Somikoron AI (Jan-Jun 2024)
+- Data Science Intern @ Somikoron AI (Jan-Jul 2024, remote, NY, USA)
   NLP news recommendation system, 50K+ articles, 75% faster extraction
-- Freelance Writer @ Prothom Alo (2014-Present)
+- Creative Writer @ Prothom Alo (2014-Present)
   Feature stories, satire, youth content
-- Writer @ Earki (2017-Present)
+- Writer @ Earki (2018-Present)
   Satirical writing, social commentary
 
 EDUCATION
-- MS Economics, Jahangirnagar University (2024-2025 expected)
-- BS Economics, Jahangirnagar University (2018-2024)
+- MSc Economics, Jahangirnagar University (2024-present, completing)
+- BSc Economics, Jahangirnagar University (2018-2024)
 
 PUBLICATIONS
-- BENI Global 10: Multilingual Economic Narrative Corpus (arXiv 2026)
-- BENI v1.0: Bangla Economic Narrative Index Dataset (HuggingFace 2026)
+- BENI Global 10: Multilingual Economic Narrative Corpus (arXiv preprint 2026)
+- Economic Narrative Indices and Media-Based Sentiment Measures:
+  a systematic review (SSRN 2026)
+- CB-SentiLex: central bank stance detection (in revision)
+- Narrative-based inflation nowcasting (in revision)
+- When Smaller Teachers Win: Bangla hate speech detection (under review)
+- Efficient Multilabel Bangla Cyberbullying Detection (under review)
+- Language-Aware Topic Modeling for Non-Latin Low-Resource Mental
+  Health Corpora (preparing submission)
+- FinFact-BD: Bengali financial misinformation benchmark (in preparation)
+- BENI v1.0: Harmonised Bangla News Dataset (HuggingFace 2026)
+- Does Institutional Quality Matter for Financial Development?
+  (undergraduate thesis, JU; presented at SAEC 2024)
 
 PROJECTS
 - AutoMLBench: Automated ML benchmarking library (Python)
@@ -106,16 +128,20 @@ PROJECTS
               content: `# Now
 
 **BENI** — Expanding economic narrative research. BENI Global 10
-paper is out on arXiv (10 languages, 620K+ articles). Working on
+paper is out on arXiv (10 languages, 522,397 articles). Working on
 cross-language classifier transfer and expanding coverage.
 
-**Roles** — LILA Lab maintainer, Doshomik IELTS system architect,
-B2G Soft AI engineer, Research Den operations lead.
+**Roles** — Doshomik IELTS lead technical architect (designing its
+AI learning infrastructure), B2G Soft AI engineer, ResearchDen
+research operation lead, LILA Lab maintainer.
+
+**Building** — SocialFlow, and a shared synthetic-data pipeline
+for Bangla NLP.
 
 **Learning** — PhD application prep, Rust async patterns, deep
 NLP for Bangla. Currently reading about narrative economics.
 
-**Building** — This retro Web OS. Every pixel, every file,
+**Also building** — This retro Web OS. Every pixel, every file,
 every paper — it's all here.`,
               metadata: { size: 520, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
             },
@@ -125,12 +151,15 @@ every paper — it's all here.`,
               content: `# Contact & Online Presence
 
 **Email:** ann.n.nabil@gmail.com
-**GitHub:** [github.com/AnnNaserNabil](https://github.com/AnnNaserNabil)
+**GitHub:** [github.com/nabil0x](https://github.com/nabil0x)
+**Glyphsmith:** [glyphsmith.dev](https://glyphsmith.dev/)
 **Website:** [nabil.iam.bd](https://nabil.iam.bd/)
 **Academic:** [Ann-Naser-Nabil.github.io](https://Ann-Naser-Nabil.github.io/)
 **LinkedIn:** [linkedin.com/in/ann-naser-nabil](https://linkedin.com/in/ann-naser-nabil)
 **Twitter/X:** [@ann_naser](https://x.com/ann_naser)
 **HuggingFace:** [huggingface.co/AnnNaserNabil](https://huggingface.co/AnnNaserNabil)
+**Scholar:** [Google Scholar](https://scholar.google.com/citations?user=QtwobpUAAAAJ)
+**ORCID:** [0009-0006-3561-045X](https://orcid.org/0009-0006-3561-045X)
 **arXiv:** [arxiv.org/search/?query=Ann+Naser+Nabil](https://arxiv.org/search/?query=Ann+Naser+Nabil)
 **Location:** Dhaka, Bangladesh`,
               metadata: { size: 480, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
@@ -153,11 +182,12 @@ every paper — it's all here.`,
               name: 'project.conf',
               type: 'file',
               content: `name: AutoMLBench
-status: ACTIVE
+status: ON PYPI
 language: Python
 type: library
 description: Automated ML Model Benchmarking framework
-url: https://github.com/AnnNaserNabil`,
+url: https://github.com/nabil0x/automlbench
+pypi: https://pypi.org/project/automlbench/`,
               metadata: { size: 150, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -202,11 +232,12 @@ different machine learning models on their data.`,
               name: 'project.conf',
               type: 'file',
               content: `name: TidyFlow
-status: ACTIVE
+status: ON PYPI
 language: Python
 type: library
 description: Lightweight Data Preprocessing Toolbox
-url: https://github.com/AnnNaserNabil`,
+url: https://github.com/nabil0x/TidyFlow
+pypi: https://pypi.org/project/tidyflow/`,
               metadata: { size: 150, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -250,11 +281,11 @@ clean_data = preprocess(df).dropna().scale().encode()
               name: 'project.conf',
               type: 'file',
               content: `name: FireViz
-status: ACTIVE
+status: ON PYPI
 language: Python
 type: library
 description: Fast & Simple Data Visualization library
-url: https://github.com/AnnNaserNabil`,
+url: https://pypi.org/project/fireviz/`,
               metadata: { size: 150, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -292,7 +323,7 @@ status: ACTIVE
 language: Python
 type: application
 description: NLP-based news recommendation system
-url: https://github.com/AnnNaserNabil/NLP-News-Recommender`,
+url: https://github.com/nabil0x/news_aggregator`,
               metadata: { size: 160, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -344,7 +375,7 @@ status: ACTIVE
 language: Python
 type: application
 description: AI-powered disease prediction and drug recommendation
-url: https://github.com/AnnNaserNabil`,
+url: https://github.com/nabil0x/Ai-Powered-Disease-Prediction-with-drug-recommendation`,
               metadata: { size: 155, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -386,7 +417,7 @@ status: ACTIVE
 language: Python
 type: application
 description: Intelligent movie recommendation engine
-url: https://github.com/AnnNaserNabil`,
+url: https://github.com/nabil0x/Watch-movies-based-on-current-mood-Genre-or-Specific-era`,
               metadata: { size: 155, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
             },
             {
@@ -432,7 +463,7 @@ Internship completed. Shipped NLP recommender in production.
 50K articles processed, 20% retention boost.
 
 10-01
-Started as Automation Engineer at Khub Soja.
+Started as Automation Operation Specialist at Khub Soja.
 n8n workflows, API integrations, event-driven systems.
 
 12-31
@@ -457,11 +488,7 @@ Data preprocessing and visualization tools.
 
 10-05
 BENI project started.
-Bangla Economic Narrative Index — combining NLP + economics.
-
-12-20
-BENI v1.0 dataset published on HuggingFace.
-First open dataset!`,
+Bangla Economic Narrative Index — combining NLP + economics.`,
           metadata: { size: 400, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/plain' },
         },
         {
@@ -469,7 +496,7 @@ First open dataset!`,
           type: 'file',
           content: `01-15
 BENI Global 10: expanded to 10 languages across Global South.
-620K+ economic articles. This is real research.
+522,397 economic articles after filtering. This is real research.
 
 03-10
 Preparing PhD applications. Bangla NLP + CSS focus.
@@ -592,7 +619,7 @@ Filipino (Philippines), Swahili (Tanzania), Urdu (Pakistan),
 and Vietnamese (Vietnam).
 
 ## Dataset
-- 10 languages, 620K+ economic articles
+- 10 languages, 522,397 economic articles (filtered from 2.8M raw documents)
 - 7 language families, 5 economic regions
 - Binary economic relevance labels
 - Source diversity: national newspapers, Wikipedia-derived, news crawls
@@ -617,7 +644,7 @@ and Vietnamese (Vietnam).
           type: 'file',
           content: `# BENI v1.0: Bangla Economic Narrative Index
 
-**Authors:** Ann Naser Nabil
+**Authors:** Ann Naser Nabil (co-authors: Umme Hafsa, Tanjim Mawla)
 **Published:** HuggingFace Datasets, 2026
 
 ## Description
@@ -641,8 +668,9 @@ over time.
           type: 'file',
           content: `# Does Institutional Quality Matter for Financial Development?
 
-**Authors:** Ann Naser Nabil
-**Published:** Undergraduate thesis, Jahangirnagar University
+**Authors:** S. Islam, M. Obaidullah, M.I. Hossen, A.N. Nabil
+**Published:** Undergraduate thesis, Jahangirnagar University; presented at the
+7th SANEM Annual Economists Conference (SAEC 2024)
 **Status:** Presented, SAEC 2024
 
 ## Abstract
@@ -653,6 +681,111 @@ and financial development outcomes in developing economies.
 Institutional economics, financial development, econometric analysis,
 developing countries`,
           metadata: { size: 350, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'ssrn_narrative_indices_review.md',
+          type: 'file',
+          content: `# Economic Narrative Indices and Media-Based Sentiment Measures
+
+A systematic review of methodologies, applications and research gaps,
+2007-2025.
+
+**Authors:** Ann Naser Nabil
+**Published:** SSRN, 2026
+**Status:** Published (SSRN)
+
+## Links
+- SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6886558`,
+          metadata: { size: 308, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'cb_sentilex.md',
+          type: 'file',
+          content: `# CB-SentiLex
+
+An Auditable Weak-Supervision Framework for Central Bank Stance
+Detection with a Bangladesh Bank Benchmark.
+
+**Authors:** Ann Naser Nabil, Umme Hafsa
+**Status:** In revision
+**Year:** 2026
+
+## Benchmark
+- Bangladesh Bank Monetary Policy Statements, 2006-2026
+- 7,432 classified sentences, lexicon, models
+- 3-annotator calibration set, MIT licence
+
+## Links
+- Data: https://doi.org/10.5281/zenodo.21337423
+- Code: https://github.com/Nabil0x/CB-Sentilex-Bengali`,
+          metadata: { size: 475, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'inflation_nowcasting.md',
+          type: 'file',
+          content: `# Narrative-Based Inflation Nowcasting
+
+Measuring price-pressure narratives in Bangla news.
+
+**Authors:** Ann Naser Nabil
+**Status:** In revision`,
+          metadata: { size: 145, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'smaller_teachers_win.md',
+          type: 'file',
+          content: `# When Smaller Teachers Win
+
+A Distillation-Quantization Pipeline for Efficient Hate Speech
+Detection in a Low-Resource Language, Bangla.
+
+**Authors:** A.N. Nabil, S. Siddique, R. Ullah, M.A.R. Mollah, S. Islam, M.S.I. Ovi
+**Status:** Under review
+**Year:** 2026
+
+## Links
+- Code: https://github.com/Nabil0x/BanglaHeteSpeech-DPQ`,
+          metadata: { size: 328, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'bangla_cyberbullying.md',
+          type: 'file',
+          content: `# Efficient Multilabel Bangla Cyberbullying Detection
+
+A Deployment-Aware Study of Knowledge Distillation and Structured
+Pruning.
+
+**Authors:** Ann Naser Nabil (co-authors: S. Siddique, M.S.I. Ovi, M. Habib, M.U. Chowdhury, S. Islam)
+**Status:** Under review
+**Year:** 2026`,
+          metadata: { size: 273, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'bapc_topic_modeling.md',
+          type: 'file',
+          content: `# Language-Aware Topic Modeling for Non-Latin Low-Resource Mental Health Corpora
+
+**Authors:** Ann Naser Nabil (co-authors: Saif Siddique, Tanjim Mawla, Umme Hafsa, Al Ishak Reza Anik)
+**Status:** Preparing submission
+
+## Links
+- Code: https://github.com/Nabil0x/bengali-topic-modeling
+- Data: https://doi.org/10.5281/zenodo.21481172`,
+          metadata: { size: 333, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
+        },
+        {
+          name: 'finfact_bd.md',
+          type: 'file',
+          content: `# FinFact-BD
+
+A benchmark for Bengali financial misinformation detection.
+
+**Authors:** Ann Naser Nabil (co-author: Saif Siddique)
+**Status:** In preparation
+
+## Links
+- Code: https://github.com/Nabil0x/FinFact-BD`,
+          metadata: { size: 213, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
         },
       ],
     },
@@ -829,9 +962,10 @@ It started with a simple question:
 Bangla, the 7th most spoken language in the world? Almost nothing.
 
 ## The Dataset
-BENI v1.0 is a Bangla Economic Narrative Index dataset.
-620K+ articles across 10 languages from the Global South.
-Published on HuggingFace and arXiv.
+BENI v1.0 is a harmonised Bangla news dataset: 1.47M articles,
+2014-2024, published on HuggingFace. BENI Global 10 extends it to
+10 languages from the Global South: 522,397 economic articles after
+filtering, in a preprint on arXiv.
 
 ## What I Learned
 1. Low-resource NLP is hard because the data doesn't exist.

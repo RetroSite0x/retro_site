@@ -67,7 +67,7 @@ function buildResumeText(): string {
   parts.push(section('PUBLICATIONS'));
   for (const p of papers) {
     parts.push(`  "${p.title}"`);
-    parts.push(`  ${p.venue}, ${p.year}`);
+    parts.push(`  ${p.year ? `${p.venue}, ${p.year}` : p.venue}`);
     parts.push('');
   }
 
