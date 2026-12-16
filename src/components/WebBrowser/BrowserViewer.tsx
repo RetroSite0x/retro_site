@@ -8,6 +8,7 @@ interface Bookmark {
 }
 
 const BOOKMARKS: Bookmark[] = [
+  { label: 'Glyphsmith', url: 'https://glyphsmith.dev/', desc: 'research & engineering practice' },
   { label: 'Personal Site', url: 'https://nabil.iam.bd/', desc: 'ann nabil — home' },
   { label: 'GitHub', url: 'https://github.com/nabil0x', desc: 'code & projects' },
   { label: 'Academic Site', url: 'https://Ann-Naser-Nabil.github.io/', desc: 'research & publications' },
