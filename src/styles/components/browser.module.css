@@ -206,6 +206,7 @@
   .famFoot :global(.gs-map__t),
   .famFoot :global(.gs-map__here) { grid-column: 3; }
   .famFoot :global(.gs-map__s) { margin: 0 0 0 -3px; }
+  .famFoot :global(.gs-map__d) { font-size: .82rem; }
 }
 @container (max-width: 520px) {
   .famHandoff { grid-template-columns: 1fr; }
