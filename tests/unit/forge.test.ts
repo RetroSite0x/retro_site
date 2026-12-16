@@ -37,13 +37,17 @@ describe('heat vocabulary', () => {
 });
 
 describe('Forge OS theme', () => {
-  it('is the default theme', () => {
-    expect(useSystemStore.getInitialState().theme).toBe('forge');
+  it('keeps green as the default; forge is selectable', () => {
+    expect(useSystemStore.getInitialState().theme).toBe('green');
+    useSystemStore.getState().setTheme('forge');
+    expect(useSystemStore.getState().theme).toBe('forge');
+    useSystemStore.getState().setTheme('green');
   });
 
-  it('migrates the old default green to forge and keeps any other choice', () => {
+  it('keeps every stored theme choice through the v1 migration', () => {
     const migrate = useSystemStore.persist.getOptions().migrate!;
-    expect((migrate({ theme: 'green' }, 0) as { theme: string }).theme).toBe('forge');
+    expect((migrate({ theme: 'green' }, 0) as { theme: string }).theme).toBe('green');
+    expect((migrate({ theme: 'forge' }, 0) as { theme: string }).theme).toBe('forge');
     expect((migrate({ theme: 'amber' }, 0) as { theme: string }).theme).toBe('amber');
     expect(useSystemStore.persist.getOptions().version).toBe(1);
   });

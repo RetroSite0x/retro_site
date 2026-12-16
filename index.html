@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="forge" data-gs-site="ann">
+<html lang="en" data-theme="green" data-gs-site="ann">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -102,9 +102,7 @@
         if (raw) {
           var t = JSON.parse(raw);
           if (t && t.state && t.state.theme) {
-            // mirrors the store migration: the old default 'green' became 'forge'
-            document.documentElement.dataset.theme =
-              (t.state.theme === 'green' && !(t.version >= 1)) ? 'forge' : t.state.theme;
+            document.documentElement.dataset.theme = t.state.theme;
           }
         }
       } catch (e) {}

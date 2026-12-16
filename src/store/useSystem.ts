@@ -57,7 +57,7 @@ export const useSystemStore = create<SystemState>()(
     (set, get) => ({
       bootPhase: 'bios',
       isLoggedIn: false,
-      theme: 'forge',
+      theme: 'green', // the owner's signature phosphor; forge stays selectable
       wallpaper: 'ann',
       soundEnabled: true,
       crtFlicker: true,
@@ -106,16 +106,10 @@ export const useSystemStore = create<SystemState>()(
     {
       name: 'nabilos-system',
       storage: createJSONStorage(() => safeStorage()),
-      // v1: Forge OS. 'green' was the old default, so a stored 'green' becomes
-      // 'forge'; any other stored choice is kept.
+      // v1: Forge OS joins the themes. Green stays the default (owner's choice),
+      // so every stored choice is kept as it is.
       version: 1,
-      migrate: (persisted, version) => {
-        const state = (persisted ?? {}) as Partial<SystemState>;
-        if (version < 1 && (state.theme === 'green' || state.theme === undefined)) {
-          return { ...state, theme: 'forge' as PhosphorTheme };
-        }
-        return state;
-      },
+      migrate: (persisted) => (persisted ?? {}) as Partial<SystemState>,
       partialize: (state) => ({
         theme: state.theme,
         wallpaper: state.wallpaper,
