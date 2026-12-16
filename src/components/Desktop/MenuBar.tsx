@@ -5,8 +5,10 @@ import { useVFSStore } from '../../store/useVFS';
 import { useWindowsStore } from '../../store/useWindows';
 import type { PhosphorTheme } from '../../types/system';
 import type { MotionMode, WallpaperId } from '../../store/useSystem';
+import { Glyph, ChapterMark } from '../Family/Family';
 
 const THEMES: { value: PhosphorTheme; label: string }[] = [
+  { value: 'forge', label: 'Forge' },
   { value: 'green', label: 'Green' },
   { value: 'amber', label: 'Amber' },
   { value: 'white', label: 'White' },
@@ -24,7 +26,7 @@ const WALLPAPERS: { value: WallpaperId; label: string }[] = [
   { value: 'none', label: 'None' },
 ];
 
-const MENU_KEYS = ['FILE', 'EDIT', 'VIEW', 'PROJECTS', 'SETTINGS'] as const;
+const MENU_KEYS = ['FORGE', 'FILE', 'EDIT', 'VIEW', 'PROJECTS', 'SETTINGS'] as const;
 type MenuKey = (typeof MENU_KEYS)[number];
 
 interface SubItem {
@@ -191,6 +193,22 @@ export function MenuBar() {
   /* ── Menu tree (memoised) ── */
   const menus: Record<MenuKey, MenuGroup> = useMemo(
     () => ({
+      FORGE: {
+        label: 'FORGE OS',
+        items: [
+          {
+            label: 'About Glyphsmith',
+            action: () => {
+              window.open('https://glyphsmith.dev/', '_blank', 'noopener');
+              openWindow({ title: 'web', content: { type: 'browser', url: 'https://glyphsmith.dev/' }, width: 800, height: 520 });
+            },
+          },
+          {
+            label: 'My other sites',
+            action: () => openWindow({ title: 'web', content: { type: 'browser' }, width: 800, height: 520 }),
+          },
+        ],
+      },
       FILE: {
         label: 'FILE',
         items: [
@@ -308,6 +326,7 @@ export function MenuBar() {
       },
     }),
     [
+      openWindow,
       openTerminal,
       logout,
       getProjectList,
@@ -655,10 +674,18 @@ export function MenuBar() {
       onKeyDown={handleKeyDown}
     >
       <div className={styles.menuLeft}>
+        <a
+          className={styles.forgeS}
+          href="https://glyphsmith.dev/"
+          rel="me"
+          aria-label="Glyphsmith: the hub and the last chapter"
+        >
+          <Glyph />
+        </a>
         {MENU_KEYS.map((key, i) => {
           const menu = menus[key];
           return (
-            <div key={key} className={styles.menuItemWrapper} role="none">
+            <div key={key} className={`${styles.menuItemWrapper}${key === 'FORGE' ? ` ${styles.forgeWrap}` : ''}`} role="none">
               <span
                 ref={(el) => {
                   triggerRefs.current[i] = el;
@@ -669,9 +696,11 @@ export function MenuBar() {
                 tabIndex={focusedTriggerIdx === i ? 0 : -1}
                 aria-haspopup="true"
                 aria-expanded={openMenu === key}
+                aria-label={key === 'FORGE' ? 'Forge OS' : undefined}
               >
-                {menu.label}
+                {key === 'FORGE' ? <span className={styles.forgeName}>{menu.label}</span> : menu.label}
               </span>
+              {key === 'FORGE' && <ChapterMark className={styles.forgeMark} />}
               {openMenu === key && (
                 <div
                   className={styles.settingsDropdown}

@@ -320,3 +320,6 @@
     font-size: 16px;
   }
 }
+
+/* Forge OS: terminal text in ember (#FFB27A, 10.8:1 on night-2), prompt chrome in phosphor-dim */
+:global([data-theme="forge"]) .terminal { --phosphor: var(--forge-text, #FFB27A); }

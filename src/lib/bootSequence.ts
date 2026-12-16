@@ -6,6 +6,8 @@
  * schedule its own timers and state transitions.
  */
 
+import { HERE } from '../data/family';
+
 // ── Beat types ──────────────────────────────────────────────────────────────
 
 export type BootBeatKind =
@@ -97,6 +99,12 @@ export const WORK_ROLES: readonly string[] = [
 ];
 
 export const WELCOME_MSG = 'System ready. Welcome, Ann.';
+
+/** Chapter III of the Glyphsmith story, printed (dim) just before WELCOME_MSG. Copy lives in family.json. */
+export const CHAPTER_LINES: readonly string[] = [
+  `CHAPTER ${HERE.numeral} \u00b7 ${HERE.chapterTitle.toUpperCase()}`,
+  `${HERE.opening} \u00b7 glyphsmith.dev`,
+];
 
 // ── Ordered beat sequence ───────────────────────────────────────────────────
 

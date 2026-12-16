@@ -591,3 +591,100 @@
 .dashboardWrap > * {
   flex: 1;
 }
+
+/* ── Glyphsmith family (all themes) ─────────────────────────────────── */
+.homeName { font: inherit; margin: 0; }
+.homeOpening { margin: 0 auto; text-align: left; }
+.homeFamily { margin: var(--space-md) calc(-1 * var(--space-md)) calc(-1 * var(--space-lg)); }
+.homeFamily :global(.gs-chapters) { padding: 24px 16px; }
+:global(:root:not([data-theme="forge"])) .homeFamily,
+:global(:root:not([data-theme="forge"])) .homeOpening {
+  --gs-fg: var(--phosphor); --gs-fg-2: var(--phosphor-dim); --gs-fg-3: var(--phosphor-dim);
+  --gs-s2: var(--phosphor-bg); --gs-s3: var(--phosphor-bg); --gs-line: var(--phosphor-dim);
+  --gs-foot-bg: var(--phosphor-bg); --gs-rail: var(--phosphor-dim); --gs-hink: var(--phosphor);
+  --gs-accent: var(--phosphor); --gs-accent-line: var(--phosphor-dim);
+  --gs-display: var(--font-terminal); --gs-body: var(--font-terminal); --gs-mono: var(--font-terminal);
+}
+.homeFamily, .homeFamily * { user-select: text; -webkit-user-select: text; }
+
+/* ── Forge OS (forge theme only) ────────────────────────────────────── */
+:global([data-theme="forge"]) .shell { background: var(--gs-night-deep, #0E1016); color: var(--gs-ash, #EDE7DA); font-family: var(--gs-body); }
+:global([data-theme="forge"]) .statusBar {
+  min-height: 52px;
+  background: var(--gs-night, #141720);
+  border-bottom: 1px solid var(--window-border);
+  font: 400 12px/1 var(--gs-mono);
+}
+.lockup { gap: 8px; }
+.lockup :global(.gs-lockup__s) svg { height: 16px; }
+.lockupName { font: 600 .72rem/1 var(--gs-display); letter-spacing: .14em; color: var(--gs-ash, #EDE7DA); }
+:global([data-theme="forge"]) .clock { color: var(--gs-steel, #8A90A0); opacity: 1; }
+:global([data-theme="forge"]) .themeToggle {
+  font: 500 .62rem/1 var(--gs-mono);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gs-t-ember, #FFB27A);
+  border-color: rgb(255 178 122 / .38);
+  min-height: 32px;
+}
+:global([data-theme="forge"]) .appHeader,
+:global([data-theme="forge"]) .dock {
+  background: var(--gs-night, #141720);
+  border-color: var(--window-border);
+}
+:global([data-theme="forge"]) .backBtn { font: 600 .8rem/1 var(--gs-display); color: var(--gs-t-ember, #FFB27A); border-color: rgb(255 178 122 / .38); }
+:global([data-theme="forge"]) .appTitle { font-family: var(--gs-display); font-weight: 600; color: var(--gs-ash, #EDE7DA); }
+:global([data-theme="forge"]) .dockItem { font-family: var(--gs-mono); color: var(--gs-steel, #8A90A0); opacity: 1; }
+:global([data-theme="forge"]) .dockItemActive { color: var(--gs-t-ember, #FFB27A); }
+:global([data-theme="forge"]) .dockItem .dockIcon { color: var(--phosphor); }
+:global([data-theme="forge"]) .dockLabel { font-size: .62rem; letter-spacing: .06em; }
+:global([data-theme="forge"]) .home { padding: 32px 16px 24px; gap: 24px; }
+:global([data-theme="forge"]) .homeGreeting { text-align: left; opacity: 1; }
+:global([data-theme="forge"]) .homeName {
+  font: 700 2.2rem/1.05 var(--gs-display);
+  color: var(--gs-ash, #EDE7DA);
+  letter-spacing: .01em;
+  text-transform: none;
+}
+:global([data-theme="forge"]) .homeGreetingSmall {
+  font: 500 .68rem/1.4 var(--gs-mono);
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gs-t-ember, #FFB27A);
+  opacity: 1;
+  margin-top: 8px;
+}
+:global([data-theme="forge"]) .sectionLabel {
+  font: 500 .62rem/1.4 var(--gs-mono);
+  letter-spacing: .14em;
+  color: var(--gs-steel, #8A90A0);
+  opacity: 1;
+}
+:global([data-theme="forge"]) .appGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+:global([data-theme="forge"]) .appTile,
+:global([data-theme="forge"]) .folderBtn {
+  border: 0;
+  background: var(--gs-night-2, #1B1F2A);
+  box-shadow: inset 0 0 0 1px var(--gs-hairline);
+  clip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);
+  color: var(--gs-ash, #EDE7DA);
+}
+:global([data-theme="forge"]) .appTile { min-height: 72px; padding: 12px 4px 8px; gap: 8px; }
+:global([data-theme="forge"]) .appTileIcon,
+:global([data-theme="forge"]) .folderIcon { color: var(--phosphor); }
+:global([data-theme="forge"]) .appTileName { font: 400 .66rem/1.2 var(--gs-mono); letter-spacing: .02em; }
+:global([data-theme="forge"]) .folderBtn { font: 600 .82rem/1 var(--gs-display); letter-spacing: .04em; }
+:global([data-theme="forge"]) .appTile:hover,
+:global([data-theme="forge"]) .appTile:active,
+:global([data-theme="forge"]) .folderBtn:hover,
+:global([data-theme="forge"]) .folderBtn:active {
+  background: var(--gs-night-3, #262B38);
+  box-shadow: inset 0 0 0 1px rgb(255 178 122 / .38);
+}
+:global([data-theme="forge"]) .fileItem:hover,
+:global([data-theme="forge"]) .contactLink:hover { background: var(--gs-night-3, #262B38); }
+:global([data-theme="forge"]) .fileName,
+:global([data-theme="forge"]) .contactName { color: var(--gs-ash, #EDE7DA); }
+:global([data-theme="forge"]) .fileMeta,
+:global([data-theme="forge"]) .contactLinkUrl { color: var(--gs-steel, #8A90A0); }
+:global([data-theme="forge"]) .fileViewContent pre { color: var(--gs-ash, #EDE7DA); font-family: var(--gs-body); }

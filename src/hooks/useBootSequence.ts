@@ -26,6 +26,7 @@ import {
   WORK_HEADING,
   WORK_ROLES,
   WELCOME_MSG,
+  CHAPTER_LINES,
   TECHNO_GLITCH_LINES,
   VISITOR_SCRAMBLE_TEXT,
 } from '../lib/bootSequence';
@@ -51,7 +52,7 @@ export interface VisitorScrambleChar {
 
 export interface CompletedLine {
   readonly text: string;
-  readonly kind: 'post' | 'command' | 'output' | 'blank' | 'ascii' | 'technoGlitch';
+  readonly kind: 'post' | 'command' | 'output' | 'blank' | 'ascii' | 'technoGlitch' | 'dim';
 }
 
 export interface BootRenderState {
@@ -213,6 +214,7 @@ function flattenBeats(beats: readonly BootBeat[]): CompletedLine[] {
         lines.push({ text: VISITOR_SCRAMBLE_TEXT, kind: 'output' });
         lines.push({ text: '', kind: 'blank' });
         lines.push({ text: './welcome.sh', kind: 'command' });
+        for (const l of CHAPTER_LINES) lines.push({ text: l, kind: 'dim' });
         lines.push({ text: WELCOME_MSG, kind: 'output' });
         break;
     }
@@ -889,6 +891,7 @@ export function useBootSequence(
                           typingVisibleChars: 0,
                         }));
                         schedule(() => {
+                          for (const l of CHAPTER_LINES) addLine(l, 'dim');
                           addLine(WELCOME_MSG, 'output');
                           if (soundEnabled()) soundEngine.successChime();
                           schedule(() => markComplete(), 600);

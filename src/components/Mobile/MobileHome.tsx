@@ -1,5 +1,6 @@
 import { identity } from '../../data/portfolio';
 import { RetroIcon, type RetroIconName } from '../icons/RetroIcon';
+import { OpeningLine, ChapterHandoff, FamilyFooter } from '../Family/Family';
 import styles from '../../styles/components/mobile.module.css';
 
 type AppId = 'terminal' | 'files' | 'dashboard' | 'browser' | 'contact';
@@ -41,9 +42,10 @@ export function MobileHome({ onOpenApp }: MobileHomeProps) {
     <div className={styles.home}>
       {/* Greeting */}
       <div className={styles.homeGreeting}>
-        <div>{identity.displayName}</div>
+        <h1 className={styles.homeName}>{identity.displayName}</h1>
         <div className={styles.homeGreetingSmall}>{identity.role}</div>
       </div>
+      <OpeningLine className={styles.homeOpening} />
 
       {/* App grid */}
       <div>
@@ -77,6 +79,12 @@ export function MobileHome({ onOpenApp }: MobileHomeProps) {
             </button>
           ))}
         </div>
+      </div>
+
+      {/* The Glyphsmith family: chapter handoff, then the hallmark footer, last */}
+      <div className={`${styles.homeFamily} fam`}>
+        <ChapterHandoff />
+        <FamilyFooter />
       </div>
     </div>
   );

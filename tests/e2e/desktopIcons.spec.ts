@@ -2,9 +2,12 @@ import { test, expect } from '@playwright/test';
 
 test('desktop icon position persists across a reload', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByText('PRESS ANY KEY TO STRIKE')).toBeVisible({ timeout: 10000 });
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(1200);
 
   const skip = page.getByRole('button', { name: /skip/i });
-  if (await skip.isVisible().catch(() => false)) await skip.click();
+  await skip.click({ timeout: 10000 }).catch(() => {});
   await expect(page.getByRole('menuitem', { name: 'FILE' })).toBeVisible({ timeout: 15000 });
   await page.getByRole('button', { name: /got it/i }).click({ timeout: 2500 }).catch(() => {});
 
@@ -28,8 +31,11 @@ test('desktop icon position persists across a reload', async ({ page }) => {
   expect(stored).toContain('projects');
 
   await page.reload();
+  await expect(page.getByText('PRESS ANY KEY TO STRIKE')).toBeVisible({ timeout: 10000 });
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(1200);
   const skip2 = page.getByRole('button', { name: /skip/i });
-  if (await skip2.isVisible().catch(() => false)) await skip2.click();
+  await skip2.click({ timeout: 10000 }).catch(() => {});
   await expect(page.getByRole('menuitem', { name: 'FILE' })).toBeVisible({ timeout: 15000 });
   await page.getByRole('button', { name: /got it/i }).click({ timeout: 2500 }).catch(() => {});
 

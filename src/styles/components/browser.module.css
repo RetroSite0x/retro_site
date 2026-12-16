@@ -63,20 +63,23 @@
   color: var(--phosphor-bg);
 }
 
-/* Content area */
+/* Content area (scrolls: the start page holds the bookmarks, the chapter handoff and the story map) */
 .content {
   flex: 1;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
   padding: 16px;
   overflow: auto;
+  min-height: 0;
 }
 
 /* Bookmarks */
 .bookmarks {
   text-align: center;
   width: 100%;
+  margin: auto 0;
+  container-type: inline-size;
 }
 
 .bookmarksHeader {
@@ -96,6 +99,8 @@
 }
 
 .bookmarkItem {
+  text-decoration: none;
+  align-items: center;
   background: none;
   border: 1px solid var(--phosphor-dim);
   color: var(--phosphor);
@@ -175,3 +180,97 @@
   color: var(--phosphor-dim);
   font-size: 11px;
 }
+
+.bookmarkText { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.bookmarkDot, .bookmarkS { display: none; }
+
+/* The family handoff and story map, under the bookmarks (all themes; classic themes draw them in phosphor) */
+.famHandoff { padding: 24px 0 16px; text-align: left; }
+.famFoot { text-align: left; margin: 0 -16px -16px; }
+:global(:root:not([data-theme="forge"])) .bookmarks {
+  --gs-fg: var(--phosphor); --gs-fg-2: var(--phosphor-dim); --gs-fg-3: var(--phosphor-dim);
+  --gs-s2: var(--phosphor-bg); --gs-s3: var(--phosphor-bg); --gs-line: var(--phosphor-dim);
+  --gs-foot-bg: var(--phosphor-bg); --gs-rail: var(--phosphor-dim); --gs-hink: var(--phosphor);
+  --gs-accent: var(--phosphor); --gs-accent-line: var(--phosphor-dim); --gs-accent-tint: transparent;
+  --gs-focus: var(--phosphor);
+  --gs-display: var(--font-ui); --gs-body: var(--font-ui); --gs-mono: var(--font-ui);
+}
+:global(:root:not([data-theme="forge"])) .famHandoff > * { box-shadow: inset 0 0 0 1px var(--phosphor-dim); clip-path: none; }
+
+/* The story map is drawn for the window, not the viewport: vertical unless the window is wide */
+@container (max-width: 899px) {
+  .famFoot :global(.gs-map__list) { grid-template-columns: none; gap: 4px; }
+  .famFoot :global(.gs-map__list)::before { left: 3.5px; right: auto; top: 22px; bottom: 22px; width: 1px; height: auto; }
+  .famFoot :global(.gs-map__st) > a,
+  .famFoot :global(.gs-map__st) > span { grid-template-columns: 8px 4.2em 1fr; align-items: center; gap: 4px 16px; height: auto; }
+  .famFoot :global(.gs-map__t),
+  .famFoot :global(.gs-map__here) { grid-column: 3; }
+  .famFoot :global(.gs-map__s) { margin: 0 0 0 -3px; }
+}
+@container (max-width: 520px) {
+  .famHandoff { grid-template-columns: 1fr; }
+  .famHandoff :global(.gs-chapters__next) { order: -1; }
+}
+
+/* ── Forge OS: the family hallmark wall (forge theme only) ─────────────── */
+:global([data-theme="forge"]) .browser { font-family: var(--gs-body); color: var(--gs-ash, #EDE7DA); }
+:global([data-theme="forge"]) .toolbar { background: var(--gs-night, #141720); border-bottom-color: var(--gs-hairline); gap: 8px; }
+:global([data-theme="forge"]) .navDeco { font: 500 .62rem/1 var(--gs-mono); letter-spacing: .14em; color: var(--gs-steel, #8A90A0); }
+:global([data-theme="forge"]) .urlInput {
+  font: 400 .75rem/1.4 var(--gs-mono);
+  color: var(--gs-ash, #EDE7DA);
+  background: var(--gs-night-deep, #0E1016);
+  border-color: var(--gs-cold-steel, #3A4050);
+  padding: 4px 8px;
+}
+:global([data-theme="forge"]) .urlInput::placeholder { color: var(--gs-steel, #8A90A0); }
+:global([data-theme="forge"]) .urlInput:focus { border-color: var(--gs-heat-orange, #FF9A4A); }
+:global([data-theme="forge"]) .goBtn,
+:global([data-theme="forge"]) .backBtn {
+  font: 600 .68rem/1 var(--gs-display);
+  letter-spacing: .1em;
+  color: var(--gs-night, #141720);
+  background: var(--gs-t-ember, #FFB27A);
+  border: 0;
+  padding: 4px 12px;
+}
+:global([data-theme="forge"]) .goBtn:hover,
+:global([data-theme="forge"]) .backBtn:hover { filter: brightness(1.08); background: var(--gs-t-ember, #FFB27A); color: var(--gs-night, #141720); }
+:global([data-theme="forge"]) .content { padding: 24px 16px 16px; }
+:global([data-theme="forge"]) .bookmarks { text-align: left; max-width: 1120px; margin: 0 auto; }
+:global([data-theme="forge"]) .bookmarksHeader {
+  font: 500 .62rem/1.4 var(--gs-mono);
+  letter-spacing: .14em;
+  color: var(--gs-steel, #8A90A0);
+  margin-bottom: 12px;
+}
+:global([data-theme="forge"]) .bookmarkGrid { grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; }
+@container (min-width: 380px) { :global([data-theme="forge"]) .bookmarkGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@container (min-width: 560px) { :global([data-theme="forge"]) .bookmarkGrid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+:global([data-theme="forge"]) .bookmarkItem {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  min-height: 56px;
+  text-align: left;
+  font-family: var(--gs-body);
+  border: 0;
+  color: var(--gs-ash, #EDE7DA);
+}
+:global([data-theme="forge"]) .bookmarkItem:hover { background: var(--gs-night-3, #262B38); color: var(--gs-ash, #EDE7DA); }
+:global([data-theme="forge"]) .bookmarkHub { grid-column: span 2; }
+@container (max-width: 379px) { :global([data-theme="forge"]) .bookmarkHub { grid-column: auto; } }
+:global([data-theme="forge"]) .bookmarkDot {
+  display: block; flex: none; width: 10px; height: 10px; transform: rotate(45deg);
+  background: var(--gs-c);
+}
+:global([data-theme="forge"]) .bookmarkS { display: block; flex: none; height: 18px; width: auto; fill: var(--gs-gold, #E2A33A); }
+:global([data-theme="forge"]) .bookmarkText { gap: 4px; }
+:global([data-theme="forge"]) .bookmarkLabel { font: 600 .9rem/1.25 var(--gs-display); color: var(--gs-ash, #EDE7DA); overflow-wrap: anywhere; }
+:global([data-theme="forge"]) .bookmarkDesc { font: 400 .7rem/1.35 var(--gs-mono); color: var(--gs-ash-2); opacity: 1; }
+:global([data-theme="forge"]) .bookmarksHint { font: 400 .7rem/1.4 var(--gs-mono); color: var(--gs-steel, #8A90A0); opacity: 1; }
+:global([data-theme="forge"]) .statusBar { background: var(--gs-night, #141720); border-top-color: var(--gs-hairline); }
+:global([data-theme="forge"]) .statusText { font: 400 .68rem/1.4 var(--gs-mono); color: var(--gs-steel, #8A90A0); }
+:global([data-theme="forge"]) .launched { color: var(--gs-ash, #EDE7DA); font: 400 .9rem/1.5 var(--gs-body); margin: auto; }
+:global([data-theme="forge"]) .launchedUrl { color: var(--gs-t-ember, #FFB27A); font-family: var(--gs-mono); }

@@ -70,7 +70,13 @@ export default function App() {
     deepLinkParsed = true;
 
     const params = new URLSearchParams(window.location.search);
-    const shouldSkipBoot = params.get('skip-boot') === '1' || params.get('guest') === '1';
+    // Reduced motion (OS setting under Motion: AUTO, or Motion: OFF) lands on the
+    // desktop with no boot animation, the same as ?skip-boot=1.
+    const motion = useSystemStore.getState().motion;
+    const reduceMotion =
+      motion === 'off' ||
+      (motion === 'auto' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches === true);
+    const shouldSkipBoot = params.get('skip-boot') === '1' || params.get('guest') === '1' || reduceMotion;
     const openParam = params.get('open');
 
     if (shouldSkipBoot) {

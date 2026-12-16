@@ -1,0 +1,18 @@
+/* ann.iam.bd overrides for the vendored Glyphsmith family kit (public/glyphsmith/).
+   The kit itself is never edited here. */
+
+/* Heat pills on files: the signature device lives in the forge theme; classic themes keep their listings. */
+.fs-cell { min-width: 0; display: flex; align-items: center; }
+:root:not([data-theme="forge"]) .fs-cell { display: none; }
+
+/* The kit's components use their own type; keep the OS's global text-shadow and pixel smoothing off them. */
+.gs-foot, .gs-chapters, .gs-opening, .gs-pill, .gs-chmark, .fam {
+  text-shadow: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+/* Forge OS keeps a 16px root so the kit's rem-based type never drops below .6rem = 9.6px
+   (the classic themes shrink the root to 14px/12px on small screens). */
+html[data-theme="forge"] { font-size: 16px; }
+.fs-cell .gs-pill { max-width: 18em; }

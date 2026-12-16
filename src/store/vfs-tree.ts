@@ -578,6 +578,7 @@ Notes: Try gradient accumulation next.`,
 
 **Authors:** Ann Naser Nabil
 **Published:** arXiv:2606.10225, June 2026
+**Status:** arXiv preprint
 **License:** arXiv perpetual non-exclusive license
 
 ## Abstract
@@ -642,6 +643,7 @@ over time.
 
 **Authors:** Ann Naser Nabil
 **Published:** Undergraduate thesis, Jahangirnagar University
+**Status:** Presented, SAEC 2024
 
 ## Abstract
 Investigates the relationship between institutional quality indicators

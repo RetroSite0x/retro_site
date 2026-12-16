@@ -1,4 +1,7 @@
-import { useState, useCallback } from 'react';
+import { useState, useCallback, type CSSProperties } from 'react';
+import { useSystemStore } from '../../store/useSystem';
+import { familyAccentFor } from '../../data/family';
+import { Glyph, ChapterHandoff, FamilyFooter } from '../Family/Family';
 import styles from '../../styles/components/browser.module.css';
 
 interface Bookmark {
@@ -27,7 +30,9 @@ interface BrowserViewerProps {
 
 export function BrowserViewer({ initialUrl }: BrowserViewerProps) {
   const [url, setUrl] = useState(initialUrl ?? '');
-  const [lastUrl, setLastUrl] = useState<string | null>(null);
+  // A window opened on a URL (FORGE OS > About Glyphsmith) shows it as launched.
+  const [lastUrl, setLastUrl] = useState<string | null>(initialUrl ?? null);
+  const isForge = useSystemStore((s) => s.theme) === 'forge';
 
   const navigate = useCallback((target: string) => {
     const trimmed = target.trim();
@@ -54,9 +59,10 @@ export function BrowserViewer({ initialUrl }: BrowserViewerProps) {
     navigate(url);
   };
 
+  // Bookmarks are real links (crawlable, open in a new tab); the window records the launch.
   const handleBookmark = (bookmark: Bookmark) => {
     setUrl(bookmark.url);
-    navigate(bookmark.url);
+    setLastUrl(bookmark.url);
   };
 
   return (
@@ -86,24 +92,41 @@ export function BrowserViewer({ initialUrl }: BrowserViewerProps) {
             </button>
           </div>
         ) : (
-          <div className={styles.bookmarks}>
-            <div className={styles.bookmarksHeader}>bookmarks</div>
+          <div className={`${styles.bookmarks} fam`}>
+            <div className={styles.bookmarksHeader}>Bookmarks</div>
             <div className={styles.bookmarkGrid}>
-              {BOOKMARKS.map((bm) => (
-                <button
-                  key={bm.url}
-                  className={styles.bookmarkItem}
-                  onClick={() => handleBookmark(bm)}
-                  title={bm.url}
-                >
-                  <span className={styles.bookmarkLabel}>{bm.label}</span>
-                  <span className={styles.bookmarkDesc}>{bm.desc}</span>
-                </button>
-              ))}
+              {BOOKMARKS.map((bm, i) => {
+                const accent = familyAccentFor(bm.url);
+                const isHub = i === 0;
+                return (
+                  <a
+                    key={bm.url}
+                    href={bm.url}
+                    target="_blank"
+                    rel={accent ? 'me noopener' : 'noopener noreferrer'}
+                    className={`${styles.bookmarkItem}${isForge ? ' gs-plate' : ''}${isHub ? ` ${styles.bookmarkHub}` : ''}`}
+                    onClick={() => handleBookmark(bm)}
+                    title={bm.url}
+                    style={{ '--gs-c': accent ?? 'var(--gs-steel)' } as CSSProperties}
+                  >
+                    {isHub ? (
+                      <Glyph className={styles.bookmarkS} />
+                    ) : (
+                      <span className={styles.bookmarkDot} aria-hidden="true" />
+                    )}
+                    <span className={styles.bookmarkText}>
+                      <span className={styles.bookmarkLabel}>{bm.label}</span>
+                      <span className={styles.bookmarkDesc}>{bm.desc}</span>
+                    </span>
+                  </a>
+                );
+              })}
             </div>
             <p className={styles.bookmarksHint}>
               or type a URL above and press GO
             </p>
+            <ChapterHandoff className={styles.famHandoff} />
+            <FamilyFooter className={styles.famFoot} />
           </div>
         )}
       </div>

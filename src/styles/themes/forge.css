@@ -1,0 +1,22 @@
+/* Forge OS: the default theme. The same machine, built of night steel, lit by ember.
+   Values from the family spec 2.2; the family tokens (--gs-*) come from public/glyphsmith. */
+[data-theme="forge"] {
+  --phosphor: #FF9A4A;                 /* chrome lines, cursor, icons */
+  --phosphor-dim: #C07A44;             /* 5.5:1 on #0E1016; lowest text colour in the OS */
+  --phosphor-bg: #0E1016;              /* --gs-night-deep */
+  --phosphor-glow: 0 0 4px rgb(255 154 74 / .28);
+  --phosphor-glow-strong: 0 0 8px rgb(255 154 74 / .38), 0 0 18px rgb(255 120 30 / .12);
+  --phosphor-scanline: rgba(0, 0, 0, .08);
+  --window-title-bg: #1B1F2A;
+  --window-border: rgb(255 154 74 / .45);
+  --menu-bar-bg: #141720;
+  --text-cursor: #FFD27A;
+  --text-cursor-glow: 0 0 6px #FFC15A;
+  --chromatic-aberration: none;
+  --font-ui: "JetBrains Mono", "IBM Plex Mono", monospace;   /* chrome and file views */
+  /* --font-terminal stays VT323 */
+
+  /* Forge-only helpers */
+  --forge-text: #FFB27A;               /* terminal text, 10.8:1 */
+  --forge-crt-scan: .6;                /* scanline layer opacity (x .08 = 40% of the old strength) */
+}

@@ -8,6 +8,12 @@ test.describe('Retro UNIX Workstation', () => {
     await page.goto('/');
 
     // ------------------------------------------------------------------
+    // Phase 0: Boot gate — Forge OS waits for a key before it strikes
+    // ------------------------------------------------------------------
+    await expect(page.getByText('PRESS ANY KEY TO STRIKE')).toBeVisible({ timeout: 10000 });
+    await page.keyboard.press('Enter');
+
+    // ------------------------------------------------------------------
     // Phase 1: Typing intro — types Ann Naser Nabil's info
     // ------------------------------------------------------------------
     // The intro types immediately on load; the first command + name appear first.
@@ -21,9 +27,8 @@ test.describe('Retro UNIX Workstation', () => {
     // and advances to login. (Also covers the reduced-motion path, where the
     // script renders immediately and no SKIP button is present.)
     const skip = page.getByRole('button', { name: /skip/i });
-    if (await skip.isVisible().catch(() => false)) {
-      await skip.click();
-    }
+    // The SKIP button appears once the name has assembled.
+    await skip.click({ timeout: 10000 }).catch(() => {});
 
     // ------------------------------------------------------------------
     // Phase 3: Login auto-submits, landing on the desktop
@@ -47,8 +52,8 @@ test.describe('Retro UNIX Workstation', () => {
     const projectsIcon = page.getByText('projects', { exact: true }).first();
     await projectsIcon.dblclick();
 
-    // The directory viewer header shows the path, e.g. "/projects"
-    await expect(page.getByText('/projects', { exact: true }).first()).toBeVisible({ timeout: 5000 });
+    // The directory viewer window opens, titled after the folder
+    await expect(page.getByRole('dialog', { name: 'projects' })).toBeVisible({ timeout: 5000 });
 
     // ------------------------------------------------------------------
     // Phase 6: Close the directory window using the Close button

@@ -3,6 +3,9 @@ import { useSystemStore } from '../../store/useSystem';
 export function CRTOverlay() {
   const crtFlicker = useSystemStore((s) => s.crtFlicker);
   const motion = useSystemStore((s) => s.motion);
+  const theme = useSystemStore((s) => s.theme);
+  // Forge OS keeps the CRT at 40% of its scanline strength and never flickers.
+  const isForge = theme === 'forge';
 
   const isMotionOff =
     motion === 'off' ||
@@ -50,6 +53,7 @@ export function CRTOverlay() {
           position: 'absolute',
           inset: 0,
           willChange: 'opacity',
+          opacity: isForge ? 'var(--forge-crt-scan, .6)' : undefined,
           background: `repeating-linear-gradient(
             0deg,
             transparent 0px,
@@ -72,7 +76,7 @@ export function CRTOverlay() {
             rgba(255,255,255,0.015) 540px,
             rgba(255,255,255,0.015) 542px
           )`,
-          animation: isMotionOff || !crtFlicker ? 'none' : 'refresh 8s linear infinite',
+          animation: isMotionOff || !crtFlicker || isForge ? 'none' : 'refresh 8s linear infinite',
         }}
       />
       {/* Vignette — radial gradient darkening edges like a real CRT */}
@@ -115,7 +119,7 @@ export function CRTOverlay() {
         }}
       />
       {/* Phosphor flicker (optional) — more subtle range */}
-      {crtFlicker && !isMotionOff && (
+      {crtFlicker && !isMotionOff && !isForge && (
         <div
           style={{
             position: 'absolute',

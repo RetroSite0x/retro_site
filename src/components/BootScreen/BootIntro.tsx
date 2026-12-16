@@ -231,6 +231,8 @@ export function BootIntro({ onComplete }: BootIntroProps) {
                 <span className={styles.ascii}>{line.text}</span>
               ) : line.kind === 'output' ? (
                 <span>{line.text}</span>
+              ) : line.kind === 'dim' ? (
+                <span className={styles.dim}>{line.text}</span>
               ) : line.kind === 'technoGlitch' ? (
                 <span className={styles.technoGlitchLine}>{line.text}</span>
               ) : (
@@ -310,7 +312,7 @@ export function BootIntro({ onComplete }: BootIntroProps) {
 
       {!bootStarted && (
         <div className={styles.bootGate}>
-          <div className={styles.bootGateTitle}>PRESS ANY KEY TO BOOT</div>
+          <div className={styles.bootGateTitle}>PRESS ANY KEY TO STRIKE</div>
           <div className={styles.bootGateHint}>click or press any key</div>
         </div>
       )}

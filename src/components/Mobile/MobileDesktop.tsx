@@ -8,6 +8,7 @@ import { MobileHome } from './MobileHome';
 import { MobileFiles } from './MobileFiles';
 import { MobileContact } from './MobileContact';
 import { RetroIcon, type RetroIconName } from '../icons/RetroIcon';
+import { Glyph, ChapterMark } from '../Family/Family';
 import styles from '../../styles/components/mobile.module.css';
 
 type AppId = 'home' | 'terminal' | 'files' | 'dashboard' | 'browser' | 'contact';
@@ -27,7 +28,7 @@ const DOCK_ITEMS: readonly DockItem[] = [
   { id: 'contact',   icon: 'contact',   label: 'Contact' },
 ] as const;
 
-const THEME_CYCLE: readonly PhosphorTheme[] = ['green', 'amber', 'white', 'blue'] as const;
+const THEME_CYCLE: readonly PhosphorTheme[] = ['forge', 'green', 'amber', 'white', 'blue'] as const;
 
 function useClock(): string {
   const [time, setTime] = useState(() => formatTime());
@@ -72,7 +73,17 @@ export function MobileDesktop() {
       {/* Status bar */}
       <div className={styles.statusBar}>
         <div className={styles.statusLeft}>
-          <span className={styles.hostLabel}>{username}@retro</span>
+          {theme === 'forge' ? (
+            <div className={`gs-lockup ${styles.lockup}`}>
+              <a className="gs-lockup__s" href="https://glyphsmith.dev/" rel="me" aria-label="Glyphsmith: the hub and the last chapter">
+                <Glyph />
+              </a>
+              <span className={styles.lockupName}>FORGE OS</span>
+              <ChapterMark />
+            </div>
+          ) : (
+            <span className={styles.hostLabel}>{username}@retro</span>
+          )}
         </div>
         <div className={styles.statusRight}>
           <span className={styles.clock}>{clock}</span>

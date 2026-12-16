@@ -4,6 +4,8 @@ import type { WindowState, WindowContent } from '../types/window';
 import { safeStorage } from '../lib/storage';
 import { windowLayerHeight } from '../lib/layout';
 
+const FORGE_DIRECTORY_WIDTH = 680;
+
 const WINDOW_SIZE_CONSTRAINTS: Record<WindowContent['type'], { defaultWidth: number; defaultHeight: number; minWidth: number; minHeight: number; maxWidth: number; maxHeight: number }> = {
   terminal: { defaultWidth: 640, defaultHeight: 360, minWidth: 400, minHeight: 200, maxWidth: 1200, maxHeight: 800 },
   browser: { defaultWidth: 800, defaultHeight: 500, minWidth: 500, minHeight: 300, maxWidth: 1400, maxHeight: 900 },
@@ -63,9 +65,14 @@ export const useWindowsStore = create<WindowsState>()(
         const { x, y } = config.x !== undefined ? { x: config.x, y: config.y ?? 60 } : cascadePosition();
 
         const constraints = WINDOW_SIZE_CONSTRAINTS[config.content.type];
-        const width = config.width
+        const baseWidth = config.width
           ? Math.min(constraints.maxWidth, Math.max(constraints.minWidth, config.width))
           : constraints.defaultWidth;
+        // Forge OS directory lists carry a status pill column, so they open a little wider.
+        const width =
+          config.content.type === 'directoryViewer' && document.documentElement.dataset.theme === 'forge'
+            ? Math.max(baseWidth, FORGE_DIRECTORY_WIDTH)
+            : baseWidth;
         const height = config.height
           ? Math.min(constraints.maxHeight, Math.max(constraints.minHeight, config.height))
           : constraints.defaultHeight;

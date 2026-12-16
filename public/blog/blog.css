@@ -1,0 +1,62 @@
+/* ann.iam.bd static blog pages, in the Glyphsmith family (Chapter III, ember temper).
+   Tokens and shared components come from /glyphsmith/glyphsmith-family.css. */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+html { background: var(--gs-night-deep); }
+body {
+  min-height: 100vh;
+  background: var(--gs-night-deep);
+  color: var(--gs-ash);
+  font: 400 1.0625rem/1.7 var(--gs-body);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a:focus-visible { outline: 2px solid var(--gs-accent); outline-offset: 3px; }
+
+/* header: lockup + the two existing links */
+.top { border-bottom: 1px solid var(--gs-hairline); background: var(--gs-night); }
+.top__in { max-width: 72rem; margin: 0 auto; padding: 4px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; }
+.gs-lockup__name { font: 600 .95rem/1 var(--gs-display); letter-spacing: .04em; color: var(--gs-ash); text-decoration: none; }
+.gs-lockup__name:hover { color: var(--gs-accent); }
+.nav { display: flex; gap: 8px 24px; flex-wrap: wrap; font: 500 .68rem/1.4 var(--gs-mono); letter-spacing: .12em; text-transform: uppercase; }
+.nav a { display: inline-flex; align-items: center; min-height: 44px; color: var(--gs-ash-2); text-decoration: none; }
+.nav a:hover { color: var(--gs-accent); }
+
+/* reading column */
+.wrap { max-width: 42em; margin: 0 auto; padding: 72px 16px 48px; }
+.kicker { display: block; margin-bottom: 12px; font: 500 .68rem/1.4 var(--gs-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--gs-accent); }
+h1 { font: 700 clamp(2.2rem, 1.4rem + 3vw, 3.6rem)/1.05 var(--gs-display); color: var(--gs-ash); letter-spacing: .01em; margin-bottom: 16px; }
+.lede { color: var(--gs-ash-2); max-width: 36em; }
+.wordmark { margin-bottom: 24px; font: 400 9px/1.15 var(--gs-mono); white-space: pre; color: var(--gs-accent); opacity: .85; overflow: hidden; }
+@media (max-width: 620px) { .wordmark { display: none; } .wrap { padding-top: 48px; } }
+
+/* index: status line and post rows */
+.status { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin: 48px 0 16px; padding: 12px 0; border-top: 1px solid var(--gs-hairline); border-bottom: 1px solid var(--gs-hairline); font: 500 .68rem/1.4 var(--gs-mono); letter-spacing: .1em; color: var(--gs-steel); }
+.status b { font-weight: 500; color: var(--gs-accent); }
+.posts { display: grid; gap: 12px; list-style: none; }
+.post { padding: 24px; }
+.post__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 12px; font: 500 .68rem/1.4 var(--gs-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gs-steel); }
+.post__meta time { color: var(--gs-accent); }
+.post__title { font: 600 1.35rem/1.25 var(--gs-display); color: var(--gs-ash); margin-bottom: 8px; }
+a.gs-plate:hover .post__title { color: var(--gs-accent); }
+.post__excerpt { font-size: .95rem; color: var(--gs-ash-2); }
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; list-style: none; }
+.tags .gs-stamp { height: 28px; font-size: .66rem; font-family: var(--gs-mono); font-weight: 500; letter-spacing: .08em; text-transform: uppercase; }
+
+/* article */
+.meta { display: flex; flex-wrap: wrap; gap: 8px 16px; padding-bottom: 24px; margin-bottom: 32px; border-bottom: 1px solid var(--gs-hairline); font: 500 .68rem/1.4 var(--gs-mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gs-steel); }
+.meta time { color: var(--gs-accent); }
+article h2 { font: 600 clamp(1.35rem, 1.1rem + 1vw, 1.7rem)/1.2 var(--gs-display); color: var(--gs-ash); margin: 48px 0 12px; }
+article p, article ul, article ol { margin-bottom: 16px; color: var(--gs-ash-2); }
+article ul, article ol { padding-left: 1.4em; }
+article li { margin-bottom: 8px; }
+article li::marker { color: var(--gs-accent); }
+article strong { color: var(--gs-ash); font-weight: 600; }
+article em { color: var(--gs-ash); }
+article a { color: var(--gs-ash); text-decoration: underline 1px var(--gs-accent-line); text-underline-offset: .22em; }
+article a:hover { text-decoration: underline 2px var(--gs-accent); }
+.highlight { margin: 24px 0; padding: 16px 24px; background: var(--gs-night-2); box-shadow: inset 2px 0 0 var(--gs-accent); color: var(--gs-ash); }
+
+.gs-chapters { --gs-foot-max: 72rem; }
+.gs-foot { --gs-foot-max: 72rem; }
+.gs-foot__legal a { color: var(--gs-ash); }

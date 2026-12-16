@@ -3,6 +3,8 @@ import { useVFSStore } from '../../store/useVFS';
 import { useWindowsStore } from '../../store/useWindows';
 import { getNode, splitPath } from '../../lib/vfs';
 import type { FSNode } from '../../types/vfs';
+import { nodeStatus } from '../../lib/fileStatus';
+import { StatusPill } from '../Family/StatusPill';
 import styles from '../../styles/components/file-manager.module.css';
 
 export function FileManager() {
@@ -170,7 +172,7 @@ export function FileManager() {
               onDoubleClick={() => handleOpen(child)}
             >
               <span className={styles.entryIcon}>[📁]</span>
-              <span className={styles.entryName}>{child.name}/</span>
+              <span className={styles.entryName}>{child.name}/ <StatusPill info={nodeStatus(child)} /></span>
               <span className={styles.entryMeta}>{child.metadata.permissions}</span>
             </div>
           ))}
@@ -183,7 +185,7 @@ export function FileManager() {
               <span className={styles.entryIcon}>
                 {child.metadata.mimeType === 'text/markdown' ? '[📝]' : '[📄]'}
               </span>
-              <span className={styles.entryName}>{child.name}</span>
+              <span className={styles.entryName}>{child.name} <StatusPill info={nodeStatus(child)} /></span>
               <span className={styles.entryMeta}>{child.metadata.size} B</span>
             </div>
           ))}

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="forge" data-gs-site="ann">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Ann Naser Nabil — NLP Researcher &amp; AI Engineer</title>
     <meta name="description" content="NLP researcher and AI engineer focused on low-resource Bangla NLP, multilingual LLMs, and computational social science. Explore my work through a retro UNIX desktop experience." />
     <meta name="author" content="Ann Naser Nabil" />
-    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="theme-color" content="#0E1016" />
     <meta property="og:title" content="Ann Naser Nabil — NLP Researcher &amp; AI Engineer" />
     <meta property="og:description" content="NLP researcher and AI engineer focused on low-resource Bangla NLP, multilingual LLMs, and computational social science." />
     <meta property="og:image" content="https://ann.iam.bd/og-image.png" />
@@ -20,8 +20,10 @@
     <meta name="twitter:image" content="https://ann.iam.bd/og-image.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/VT323-latin.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/IBMPlexMono-latin-400.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/IBMPlexMono-latin-700.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/glyphsmith/fonts/chakra-petch-600.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/glyphsmith/fonts/inter-400.woff2" />
+    <!-- Glyphsmith family kit (tokens, fonts, shared components); loads before the app's global.css -->
+    <link rel="stylesheet" href="/glyphsmith/glyphsmith-family.css" />
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -77,7 +79,9 @@
         if (raw) {
           var t = JSON.parse(raw);
           if (t && t.state && t.state.theme) {
-            document.documentElement.dataset.theme = t.state.theme;
+            // mirrors the store migration: the old default 'green' became 'forge'
+            document.documentElement.dataset.theme =
+              (t.state.theme === 'green' && !(t.version >= 1)) ? 'forge' : t.state.theme;
           }
         }
       } catch (e) {}
@@ -86,36 +90,36 @@
   </head>
   <body>
     <noscript>
-      <div style="max-width:640px;margin:40px auto;padding:0 20px;font-family:monospace;color:#ccc;background:#0a0a0a;">
-        <h1 style="color:#0f0;font-size:1.6em;border-bottom:1px solid #333;padding-bottom:0.4em;">Ann Naser Nabil</h1>
-        <p style="color:#0f0;"><strong>NLP Researcher &amp; AI Engineer</strong></p>
+      <div style="max-width:640px;margin:40px auto;padding:0 20px;font-family:monospace;color:#EDE7DA;background:#0E1016;">
+        <h1 style="color:#FFB27A;font-size:1.6em;border-bottom:1px solid #3A4050;padding-bottom:0.4em;">Ann Naser Nabil</h1>
+        <p style="color:#FFB27A;"><strong>NLP Researcher &amp; AI Engineer</strong></p>
         <p>I work on making AI understand low-resource languages — especially Bangla. My research spans multilingual LLMs, computational social science, and economic narrative analysis.</p>
-        <h2 style="color:#0f0;font-size:1.2em;margin-top:1.5em;">Focus Areas</h2>
+        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Focus Areas</h2>
         <ul>
           <li>Low-Resource Bangla NLP</li>
           <li>Multilingual LLMs</li>
           <li>Computational Social Science</li>
           <li>Economic Narrative Analysis</li>
         </ul>
-        <h2 style="color:#0f0;font-size:1.2em;margin-top:1.5em;">Selected Publications</h2>
+        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Selected Publications</h2>
         <ul>
           <li>Bangla NLP research on multilingual models and low-resource language processing</li>
           <li>Computational analysis of economic narratives in Bangla media</li>
           <li>Cross-lingual transfer learning for South Asian languages</li>
         </ul>
-        <h2 style="color:#0f0;font-size:1.2em;margin-top:1.5em;">Links</h2>
+        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Links</h2>
         <ul>
-          <li><a href="https://glyphsmith.dev/" rel="me" style="color:#0ff;">Glyphsmith</a> — my research &amp; engineering practice</li>
-          <li><a href="https://nabil.iam.bd/" rel="me" style="color:#0ff;">nabil.iam.bd</a> — blog</li>
-          <li><a href="https://nabil.ami.bd/" rel="me" style="color:#0ff;">nabil.ami.bd</a> — automation portfolio</li>
-          <li><a href="https://nabil.dev.bd/" rel="me" style="color:#0ff;">nabil.dev.bd</a> — engineering notebook</li>
-          <li><a href="https://ubermensch.is-a.dev/" rel="me" style="color:#0ff;">ubermensch.is-a.dev</a> — writing & projects</li>
-          <li><a href="https://ann-naser-nabil.github.io/" rel="me" style="color:#0ff;">ann-naser-nabil.github.io</a> — academic site</li>
-          <li><a href="https://github.com/nabil0x" style="color:#0ff;">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/ann-naser-nabil" style="color:#0ff;">LinkedIn</a></li>
-          <li><a href="https://x.com/ann_naser" style="color:#0ff;">X (Twitter)</a></li>
-          <li><a href="https://orcid.org/0009-0006-3561-045X" style="color:#0ff;">ORCID</a></li>
-          <li><a href="mailto:ann.n.nabil@gmail.com" style="color:#0ff;">ann.n.nabil@gmail.com</a></li>
+          <li><a href="https://glyphsmith.dev/" rel="me" style="color:#FFD27A;text-decoration:underline;">Glyphsmith</a> — my research &amp; engineering practice</li>
+          <li><a href="https://nabil.iam.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.iam.bd</a> — blog</li>
+          <li><a href="https://nabil.ami.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.ami.bd</a> — automation portfolio</li>
+          <li><a href="https://nabil.dev.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.dev.bd</a> — engineering notebook</li>
+          <li><a href="https://ubermensch.is-a.dev/" rel="me" style="color:#FFD27A;text-decoration:underline;">ubermensch.is-a.dev</a> — writing & projects</li>
+          <li><a href="https://ann-naser-nabil.github.io/" rel="me" style="color:#FFD27A;text-decoration:underline;">ann-naser-nabil.github.io</a> — academic site</li>
+          <li><a href="https://github.com/nabil0x" style="color:#FFD27A;text-decoration:underline;">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ann-naser-nabil" style="color:#FFD27A;text-decoration:underline;">LinkedIn</a></li>
+          <li><a href="https://x.com/ann_naser" style="color:#FFD27A;text-decoration:underline;">X (Twitter)</a></li>
+          <li><a href="https://orcid.org/0009-0006-3561-045X" style="color:#FFD27A;text-decoration:underline;">ORCID</a></li>
+          <li><a href="mailto:ann.n.nabil@gmail.com" style="color:#FFD27A;text-decoration:underline;">ann.n.nabil@gmail.com</a></li>
         </ul>
       </div>
     </noscript>

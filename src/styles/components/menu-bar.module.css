@@ -509,3 +509,99 @@
   white-space: pre-wrap;
   text-align: center;
 }
+
+/* ── Family lockup in the menu bar: [gold S] FORGE OS · CH. III (all themes) ── */
+.menuLeft { align-items: center; }
+.forgeS {
+  display: inline-flex;
+  align-items: center;
+  height: var(--menu-bar-height);
+  padding: 0 2px;
+  margin-right: -8px;
+  color: var(--gs-gold, #E2A33A);          /* the hub's mark: gold on every theme */
+  transition: filter .2s;
+}
+.forgeS svg { display: block; height: 14px; width: auto; fill: currentColor; }
+.forgeS:hover { filter: brightness(1.2) drop-shadow(0 0 2px var(--gs-gold, #E2A33A)); }
+.forgeS:focus-visible { outline: 1px solid var(--phosphor); outline-offset: 1px; }
+.forgeWrap { display: flex; align-items: center; gap: 8px; }
+.forgeName { letter-spacing: .14em; }
+.forgeMark::before { content: "· "; color: var(--phosphor-dim); }
+.forgeMark { color: var(--phosphor-dim); }
+
+/* ── Forge OS (forge theme only) ──────────────────────────────────────── */
+:global([data-theme="forge"]) .menuBar {
+  background: var(--gs-night, #141720);
+  border-bottom: 1px solid var(--window-border);
+  color: var(--gs-ash, #EDE7DA);
+  font-size: 12px;
+}
+:global([data-theme="forge"]) .menuItem {
+  color: var(--gs-ash, #EDE7DA);
+  letter-spacing: .06em;
+}
+:global([data-theme="forge"]) .menuItem:hover,
+:global([data-theme="forge"]) .menuItemActive {
+  background: var(--gs-night-3, #262B38);
+  color: var(--gs-t-ember, #FFB27A);
+  box-shadow: inset 0 -1px 0 var(--gs-heat-orange, #FF9A4A);
+}
+:global([data-theme="forge"]) .forgeName {
+  font: 600 .72rem/1 var(--gs-display);
+  letter-spacing: .14em;
+  color: var(--gs-ash, #EDE7DA);
+}
+:global([data-theme="forge"]) .forgeMark { font-size: .6rem; }
+:global([data-theme="forge"]) .forgeMark,
+:global([data-theme="forge"]) .forgeMark::before { color: var(--gs-steel, #8A90A0); }
+:global([data-theme="forge"]) .taskbarLink,
+:global([data-theme="forge"]) .clock {
+  color: var(--gs-steel, #8A90A0);
+  font-size: 11px;
+}
+:global([data-theme="forge"]) .taskbarLink:hover { color: var(--gs-t-ember, #FFB27A); }
+:global([data-theme="forge"]) .settingsDropdown,
+:global([data-theme="forge"]) .dropdownSub {
+  background: var(--gs-night-2, #1B1F2A);
+  border-color: var(--window-border);
+  box-shadow: 0 12px 28px rgb(0 0 0 / .45);
+}
+:global([data-theme="forge"]) .settingsLabel,
+:global([data-theme="forge"]) .settingsActive,
+:global([data-theme="forge"]) .dropdownItem { color: var(--gs-ash, #EDE7DA); font-size: 12px; }
+:global([data-theme="forge"]) .settingsItem:hover,
+:global([data-theme="forge"]) .settingsItem:focus-visible,
+:global([data-theme="forge"]) .dropdownItem:hover,
+:global([data-theme="forge"]) .dropdownItem:focus-visible,
+:global([data-theme="forge"]) .settingsItemWithSub:hover {
+  background: var(--gs-night-3, #262B38);
+  color: var(--gs-t-ember, #FFB27A);
+}
+:global([data-theme="forge"]) .settingsItem:hover .settingsLabel,
+:global([data-theme="forge"]) .settingsItem:hover .settingsActive,
+:global([data-theme="forge"]) .settingsItem:focus-visible .settingsLabel,
+:global([data-theme="forge"]) .settingsItem:focus-visible .settingsActive,
+:global([data-theme="forge"]) .settingsItemWithSub:hover .settingsLabel { color: var(--gs-t-ember, #FFB27A); }
+
+/* Desktop icons in forge: pixel art in phosphor, mono labels in ash, ember underline when selected */
+:global([data-theme="forge"]) .iconSymbol svg { filter: drop-shadow(0 0 2px rgb(255 154 74 / .35)); }
+:global([data-theme="forge"]) .desktopIcon:hover .iconSymbol svg { filter: drop-shadow(0 0 5px rgb(255 154 74 / .55)); }
+:global([data-theme="forge"]) .desktopIcon { padding: 10px 2px; }
+:global([data-theme="forge"]) .iconLabel {
+  white-space: nowrap;
+  font: 400 .7rem/1.3 var(--gs-mono);
+  color: var(--gs-ash, #EDE7DA);
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+:global([data-theme="forge"]) .desktopIcon:hover,
+:global([data-theme="forge"]) .desktopIcon:focus-visible { background: transparent; }
+:global([data-theme="forge"]) .desktopIcon:focus-visible { outline: 2px solid var(--gs-t-ember, #FFB27A); outline-offset: 2px; }
+:global([data-theme="forge"]) .desktopIcon:hover .iconLabel { color: var(--gs-t-ember, #FFB27A); }
+:global([data-theme="forge"]) .desktopIcon:focus-visible .iconLabel,
+:global([data-theme="forge"]) .desktopIcon:focus .iconLabel {
+  color: var(--gs-t-ember, #FFB27A);
+  border-bottom-color: var(--gs-heat-orange, #FF9A4A);
+}

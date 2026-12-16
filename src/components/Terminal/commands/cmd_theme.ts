@@ -2,7 +2,7 @@ import type { CommandHandler } from '../../../types/terminal';
 import type { PhosphorTheme, CustomThemeColors } from '../../../types/system';
 import { useSystemStore } from '../../../store/useSystem';
 
-const VALID_THEMES: PhosphorTheme[] = ['green', 'amber', 'white', 'blue', 'dracula', 'nord', 'solarized', 'ubuntu'];
+const VALID_THEMES: PhosphorTheme[] = ['forge', 'green', 'amber', 'white', 'blue', 'dracula', 'nord', 'solarized', 'ubuntu'];
 
 function isValidHex(hex: string): boolean {
   return /^#[0-9a-fA-F]{3,8}$/.test(hex);

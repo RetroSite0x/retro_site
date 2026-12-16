@@ -159,3 +159,49 @@
   letter-spacing: 1px;
   line-height: 1.3;
 }
+
+/* ── Taskbar heat marker: the signature device (forge only; classic themes keep their taskbar) ── */
+.taskbarHeat { display: none !important; }
+:global([data-theme="forge"]) .taskbarHeat { display: inline-block !important; margin-right: 4px; }
+
+/* ── Forge OS (forge theme only) ──────────────────────────────────────── */
+:global([data-theme="forge"]) .desktop { background: var(--gs-night-deep, #0E1016); }
+.wallpaperForge {
+  z-index: 0;
+  /* the hero's 45° grid at 4% */
+  background:
+    repeating-linear-gradient(45deg, rgb(237 231 218 / .04) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(-45deg, rgb(237 231 218 / .04) 0 1px, transparent 1px 48px);
+}
+.wallpaperS {
+  height: 38vh;
+  width: auto;
+  fill: none;
+  stroke: rgb(255 154 74 / .07);
+  stroke-width: 1.2;
+  vector-effect: non-scaling-stroke;
+}
+:global([data-theme="forge"]) .taskbar {
+  background: var(--gs-night, #141720);
+  border-top: 1px solid var(--window-border);
+  gap: 4px;
+}
+:global([data-theme="forge"]) .taskbarItem {
+  font: 400 .7rem/1 var(--gs-mono);
+  color: var(--gs-ash, #EDE7DA);
+  border: 1px solid var(--gs-hairline, rgb(237 231 218 / .08));
+  background: var(--gs-night-2, #1B1F2A);
+  padding: 2px 10px;
+}
+:global([data-theme="forge"]) .taskbarItem:hover {
+  background: var(--gs-night-3, #262B38);
+  color: var(--gs-t-ember, #FFB27A);
+  border-color: rgb(255 178 122 / .38);
+}
+:global([data-theme="forge"]) .tab_heating { border-color: rgb(255 150 70 / .6); border-style: dashed; color: var(--gs-heating-ink, #FFB27A); }
+:global([data-theme="forge"]) .tab_cold { color: var(--phosphor-dim); }
+:global([data-theme="forge"]) .taskbarItemMinimized { opacity: 1; }
+:global([data-theme="forge"]) .showDesktopBtn {
+  border-color: var(--gs-hairline, rgb(237 231 218 / .08));
+  color: var(--gs-steel, #8A90A0);
+}

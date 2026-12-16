@@ -823,3 +823,68 @@
     border-width: 1px;
   }
 }
+
+/* ── Chapter lines before the welcome (all themes; dim) ─────────────── */
+.dim {
+  color: var(--phosphor-dim);
+  text-shadow: none;
+}
+
+/* ── Forge OS (forge theme only; the classic themes are untouched) ──── */
+:global([data-theme="forge"]) .content {
+  border: 1px solid var(--window-border);
+  background: var(--gs-night, #141720);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+:global([data-theme="forge"]) .contentHidden {
+  border-color: transparent;
+  background: transparent;
+}
+:global([data-theme="forge"]) .bootGateTitle {
+  color: var(--gs-t-ember, #FFB27A);
+  text-shadow: 0 0 6px rgb(255 154 74 / .45), 0 0 18px rgb(255 120 30 / .18);
+  letter-spacing: 4px;
+}
+:global([data-theme="forge"]) .bootGateHint {
+  font-family: var(--gs-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  color: var(--gs-steel, #8A90A0);
+}
+:global([data-theme="forge"]) .skipButton,
+:global([data-theme="forge"]) .hint {
+  font-family: var(--gs-mono);
+}
+/* nameAssemble: letters arrive white-hot and cool to ember, like the anvil's pieces */
+:global([data-theme="forge"]) .nameScrambleChar.locked {
+  color: var(--gs-t-ember, #FFB27A);
+  text-shadow: 0 0 6px rgb(255 154 74 / .5);
+  animation: forgeCool 700ms var(--gs-ease, ease-out) both;
+}
+:global([data-theme="forge"]) .nameRevealText {
+  color: var(--gs-t-ember, #FFB27A);
+  text-shadow: 0 0 10px rgb(255 154 74 / .55), 0 0 30px rgb(255 120 30 / .22);
+}
+:global([data-theme="forge"]) .nameRevealSubtitle {
+  color: var(--phosphor-dim);
+  text-shadow: none;
+}
+@keyframes forgeCool {
+  0%   { color: #FFF4D6; text-shadow: 0 0 8px #FF9A4A, 0 0 22px rgb(255 154 74 / .8); }
+  100% { color: #FFB27A; text-shadow: 0 0 6px rgb(255 154 74 / .5); }
+}
+/* glitch beats render in heat orange */
+:global([data-theme="forge"]) .glitchLine,
+:global([data-theme="forge"]) .technoGlitchLine,
+:global([data-theme="forge"]) .lineDigitalCorrupt {
+  color: var(--gs-heat-orange, #FF9A4A);
+  text-shadow: 0 0 8px rgb(255 154 74 / .6);
+}
+:global([data-theme="forge"]) .content .line {
+  color: var(--forge-text, #FFB27A);
+}
+:global([data-theme="forge"]) .content .dim,
+:global([data-theme="forge"]) .content .prompt,
+:global([data-theme="forge"]) .content .post {
+  color: var(--phosphor-dim);
+}

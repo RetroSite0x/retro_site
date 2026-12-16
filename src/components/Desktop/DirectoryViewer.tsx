@@ -4,6 +4,8 @@ import { useWindowsStore } from '../../store/useWindows';
 import { getNode } from '../../lib/vfs';
 import { coolsize, formatDate } from '../../lib/fileUtils';
 import type { FSNode } from '../../types/vfs';
+import { nodeStatus } from '../../lib/fileStatus';
+import { StatusPill } from '../Family/StatusPill';
 import fm from '../../styles/components/file-manager.module.css';
 
 interface DirectoryViewerProps {
@@ -183,6 +185,7 @@ export function DirectoryViewer({ path }: DirectoryViewerProps) {
           <div className={fm.fileList}>
             <div className={fm.fileListHeader}>
               <span>Name</span>
+              <span className="fs-cell">Status</span>
               <span style={{ textAlign: 'right' }}>Size</span>
               <span>Modified</span>
             </div>
@@ -204,6 +207,7 @@ export function DirectoryViewer({ path }: DirectoryViewerProps) {
                       {child.name}{isDir ? '/' : ''}
                     </span>
                   </div>
+                  <StatusPill info={nodeStatus(child)} />
                   <span className={fm.entrySize}>{size}</span>
                   <span className={fm.entryDate}>{date}</span>
                 </div>
@@ -226,6 +230,7 @@ export function DirectoryViewer({ path }: DirectoryViewerProps) {
                   <span className={`${fm.iconEntryLabel} ${isDir ? fm.iconEntryLabelDir : ''}`}>
                     {child.name}
                   </span>
+                  <StatusPill info={nodeStatus(child)} />
                 </div>
               );
             })}
