@@ -1,7 +1,7 @@
 /** Shared heat vocabulary (family spec 1.3a). */
 export type Heat = 'cold' | 'heating' | 'forged';
 
-const HEATING = /in (progress|development|revision)|preparing|draft|prototyp|building|wip|under review|submitted/i;
+const HEATING = /in (progress|development|revision)|prepar(ing|ation)|draft|prototyp|building|wip|under review|submitted/i;
 const COLD = /archiv|retired|deprecated|planning|planned|upcoming|idea/i;
 
 export function heatOf(status: string): Heat {
