@@ -9,12 +9,12 @@ interface ContactLink {
 }
 
 const CONTACT_LINKS: readonly ContactLink[] = [
-  { icon: '◈', label: 'GitHub (Research)', url: links.githubResearch, displayUrl: links.githubUsername },
-  { icon: '◈', label: 'GitHub (Engineering)', url: links.githubEngineering, displayUrl: '' },
+  { icon: '◈', label: 'GitHub', url: links.githubResearch, displayUrl: links.githubUsername },
   { icon: '◇', label: 'LinkedIn', url: links.linkedin, displayUrl: links.linkedinUsername },
   { icon: '✦', label: 'X / Twitter', url: links.x, displayUrl: links.xHandle },
   { icon: '⬡', label: 'HuggingFace', url: links.huggingface, displayUrl: links.huggingfaceUsername },
   { icon: '⊞', label: 'Academic Profile', url: links.academic, displayUrl: '' },
+  { icon: '⊞', label: 'Google Scholar', url: links.scholar, displayUrl: '' },
   { icon: '⊘', label: 'ORCID', url: `https://orcid.org/${links.orcid}`, displayUrl: links.orcid },
   { icon: '✉', label: 'Email', url: `mailto:${identity.email}`, displayUrl: identity.email },
 ] as const;

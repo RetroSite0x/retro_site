@@ -2,7 +2,7 @@
 
 # NABIL/86
 
-**A retro UNIX desktop portfolio for Ann Naser Nabil — NLP Researcher & AI Engineer**
+**A retro UNIX desktop portfolio for Ann Naser Nabil — researcher and AI systems builder**
 
 It cold-boots like a 1986 workstation, then drops you into a fully interactive desktop.
 
@@ -82,6 +82,6 @@ publishes it to GitHub Pages.
 
 - Live: [ann.iam.bd](https://ann.iam.bd/)
 - Blog: [nabil.iam.bd](https://nabil.iam.bd/)
-- GitHub: [@nabil0x](https://github.com/nabil0x) · [@AnnNaserNabil](https://github.com/AnnNaserNabil)
+- GitHub: [@nabil0x](https://github.com/nabil0x)
 - LinkedIn: [ann-naser-nabil](https://www.linkedin.com/in/ann-naser-nabil)
 - ORCID: [0009-0006-3561-045X](https://orcid.org/0009-0006-3561-045X)

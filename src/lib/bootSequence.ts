@@ -48,10 +48,10 @@ export const NAME_ASSEMBLE_TEXT = 'Ann Naser Nabil';
 export const IDENTITY_CARD: readonly string[] = [
   '+-----------------------------------+',
   '|  Ann Naser Nabil                  |',
-  '|  NLP Researcher & AI Engineer     |',
+  '|  Researcher & AI Systems Builder  |',
   '|  Dhaka, Bangladesh                |',
   '|  Jahangirnagar University         |',
-  '|  BSc Economics \u00b7 MSc Economics    |',
+  '|  BSc Econ \u00b7 MSc Econ (completing) |',
   '+-----------------------------------+',
 ];
 
@@ -92,10 +92,10 @@ export const LINKS_LINE =
 export const WORK_HEADING = 'Work & Passion:';
 
 export const WORK_ROLES: readonly string[] = [
-  '\u2022 Maintainer @ LILA LAB',
-  '\u2022 System Architect @ Doshomik IELTS',
+  '\u2022 Lead Technical Architect @ Doshomik IELTS',
   '\u2022 AI Engineer @ B2G Soft',
-  '\u2022 Research Operation Lead @ Research Den',
+  '\u2022 Research Operation Lead @ ResearchDen',
+  '\u2022 Maintainer @ LILA Lab',
 ];
 
 export const WELCOME_MSG = 'System ready. Welcome, Ann.';

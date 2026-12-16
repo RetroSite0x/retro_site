@@ -23,7 +23,7 @@ export const cmd_papers: CommandHandler = (args) => {
     const p = papers[i];
     const num = i + 1;
     lines.push(`[${num}] ${p.title}`);
-    lines.push(`    ${p.venue} \u2014 ${p.year}`);
+    lines.push(`    ${p.year ? `${p.venue} \u2014 ${p.year}` : p.venue}`);
     lines.push('');
   }
 

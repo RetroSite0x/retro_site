@@ -141,7 +141,7 @@ describe('ConfigViewer', () => {
     render(<ConfigViewer filePath="/home/guest/contact.md" />);
 
     expect(screen.getByText(/ann\.n\.nabil@gmail\.com/)).toBeDefined();
-    expect(screen.getByText(/github\.com\/AnnNaserNabil/)).toBeDefined();
+    expect(screen.getAllByText(/github\.com\/nabil0x/).length).toBeGreaterThan(0);
   });
 
   it('shows error for nonexistent file', () => {

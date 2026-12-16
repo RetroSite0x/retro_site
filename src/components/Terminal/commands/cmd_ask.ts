@@ -74,7 +74,7 @@ const TOPICS: Record<string, { keywords: string[]; answer: string }> = {
         (p, i) =>
           [
             `  [${i + 1}] "${p.title}"`,
-            `      ${p.venue} — ${p.year}`,
+            `      ${p.year ? `${p.venue} — ${p.year}` : p.venue}`,
             ``,
           ].join('\n')
       ),
