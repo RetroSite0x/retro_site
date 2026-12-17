@@ -660,7 +660,7 @@ over time.
 - Open-access dataset on HuggingFace
 
 ## Links
-- Dataset: huggingface.co/datasets/AnnNaserNabil/BENI_v1_0_A_Harmonised_Bangla_News_Dataset_for_Economic_Narrative_Measurement`,
+- Dataset: huggingface.co/datasets/glyphsmith/beni-v1`,
           metadata: { size: 650, createdAt: NOW, updatedAt: NOW, executable: false, permissions: 'rw-r--r--', mimeType: 'text/markdown' },
         },
         {
