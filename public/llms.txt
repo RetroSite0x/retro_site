@@ -1,0 +1,47 @@
+# Ann Naser Nabil: research desktop (ann.iam.bd)
+
+> ann.iam.bd is the research site of Ann Naser Nabil, a researcher and AI systems builder based in Dhaka, Bangladesh. It is Chapter III ("The research") of the Glyphsmith family, whose hub is https://glyphsmith.dev. The work covers low-resource Bangla NLP, multilingual LLMs, computational social science and economic narrative analysis. The site runs as Forge OS, a retro UNIX desktop in the browser; the home page also carries a plain-text version for crawlers and readers without JavaScript.
+
+Ann Naser Nabil is completing an MSc in Economics at Jahangirnagar University (BSc in Economics, Jahangirnagar University, 2018–2024). Ann Naser Nabil is lead technical architect at Doshomik IELTS (2026–present), an AI engineer at B2G Soft, Research Operation Lead at ResearchDen (Bangla NLP) and maintainer of LILA Lab. Earlier: automation operation specialist at Khub Soja and data science intern at Somikoron AI. Contact: ann.n.nabil@gmail.com.
+
+## Research
+- [BENI Global 10](https://research.glyphsmith.dev/beni-global-10): arXiv preprint, arXiv:2606.10225 (2026). Economic news narratives in 10 languages, from 522,397 articles after filtering. Paper: https://arxiv.org/abs/2606.10225
+- [Economic Narrative Indices and Media-Based Sentiment Measures](https://research.glyphsmith.dev/economic-narrative-systematic-review): Published (SSRN), 2026. A systematic review of methodologies, applications and research gaps, 2007–2025. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6886558
+- [CB-SentiLex](https://research.glyphsmith.dev/cb-sentilex): In revision. An auditable weak-supervision framework for central-bank stance detection, with a Bangladesh Bank benchmark of 7,432 sentences. Code: https://github.com/Nabil0x/CB-Sentilex-Bengali Data: https://doi.org/10.5281/zenodo.21337423
+- [Narrative-based inflation nowcasting](https://research.glyphsmith.dev/narrative-inflation-nowcasting): In revision.
+- [When Smaller Teachers Win](https://research.glyphsmith.dev/smaller-teachers-hate-speech): Under review. A distillation-quantization pipeline for efficient hate speech detection in Bangla. Code: https://github.com/Nabil0x/BanglaHeteSpeech-DPQ
+- [Efficient Multilabel Bangla Cyberbullying Detection](https://research.glyphsmith.dev/bangla-cyberbullying-detection): Under review. A deployment-aware study of knowledge distillation and structured pruning.
+- [Language-aware topic modelling for Bengali mental-health corpora](https://research.glyphsmith.dev/bapc-advice-columns): Preparing submission. Code: https://github.com/Nabil0x/bengali-topic-modeling Data (Moner Janala advice columns): https://doi.org/10.5281/zenodo.21481172
+- [FinFact-BD](https://research.glyphsmith.dev/finfact-bd): In preparation. A benchmark for Bengali financial misinformation detection. Code: https://github.com/Nabil0x/FinFact-BD
+- [BENI v1.0](https://research.glyphsmith.dev/beni-v1): Dataset, released 2026. A harmonised Bangla news dataset for economic narrative measurement: 1.47M Bangla articles, 2014–2024. Data: https://huggingface.co/datasets/AnnNaserNabil/BENI_v1_0_A_Harmonised_Bangla_News_Dataset_for_Economic_Narrative_Measurement
+- [Does Institutional Quality Matter for Financial Development?](https://research.glyphsmith.dev/institutional-quality-financial-development): Undergraduate thesis, Jahangirnagar University; presented at SAEC 2024 (7th SANEM Annual Economists Conference).
+- Bengali distress detection: Dataset, in progress. Multi-label, with severity flags; not yet released.
+
+## Projects
+- [AutoMLBench](https://pypi.org/project/automlbench/): Automated ML model benchmarking (Python, on PyPI). Code: https://github.com/nabil0x/automlbench
+- [TidyFlow](https://pypi.org/project/tidyflow/): Lightweight data preprocessing toolbox (Python, on PyPI). Code: https://github.com/nabil0x/TidyFlow
+- [FireViz](https://pypi.org/project/fireviz/): Fast and simple data visualization library (Python, on PyPI).
+- [NLP news recommendation](https://github.com/nabil0x/news_aggregator): An NLP-based news recommendation system.
+
+## Pages
+- [Home](https://ann.iam.bd/): Forge OS, the research desktop (with a plain-text version in the HTML)
+- [Blog](https://ann.iam.bd/blog/): Posts on NLP, economics, automation, and building things that matter
+- [The Story Behind BENI](https://ann.iam.bd/blog/beni-story/): Why a Bangla economic news dataset, and how BENI Global 10 extends it to 10 languages
+- [Hello, World](https://ann.iam.bd/blog/hello-world/): The first post
+
+## The Glyphsmith family
+- https://glyphsmith.dev/: Hub. The research and engineering practice (full index: https://glyphsmith.dev/llms.txt)
+- https://ubermensch.is-a.dev/: Chapter I, the newsroom
+- https://ann-naser-nabil.github.io/: Chapter II, the economics (academic site)
+- https://ann.iam.bd/: Chapter III, the research (this site)
+- https://nabil.ami.bd/: Chapter IV, the automation
+- https://nabil.dev.bd/: Chapter V, the engineering notebook
+- https://nabil.iam.bd/: Chapter VI, the journal (blog)
+
+## Elsewhere
+- https://github.com/Nabil0x
+- https://www.linkedin.com/in/ann-naser-nabil/
+- https://scholar.google.com/citations?user=QtwobpUAAAAJ
+- https://orcid.org/0009-0006-3561-045X
+- https://huggingface.co/AnnNaserNabil
+- https://x.com/ann_naser

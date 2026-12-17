@@ -4,12 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>Ann Naser Nabil | Researcher and AI Systems Builder · Bangla NLP</title>
-    <meta name="description" content="Researcher and AI systems builder in Dhaka working on Bangla NLP, narrative economics and computational social science. Explore the research through a retro UNIX desktop." />
+    <meta name="description" content="Researcher and AI systems builder in Dhaka working on Bangla NLP, narrative economics and computational social science, shown as a retro UNIX desktop." />
     <meta name="author" content="Ann Naser Nabil" />
+    <link rel="canonical" href="https://ann.iam.bd/" />
     <meta name="theme-color" content="#0E1016" />
     <meta property="og:title" content="Ann Naser Nabil | Researcher and AI Systems Builder · Bangla NLP" />
     <meta property="og:description" content="Researcher and AI systems builder in Dhaka working on Bangla NLP, narrative economics and computational social science." />
     <meta property="og:image" content="https://ann.iam.bd/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ann Naser Nabil, researcher and AI systems builder" />
     <meta property="og:url" content="https://ann.iam.bd/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Ann Naser Nabil" />
@@ -19,6 +23,7 @@
     <meta name="twitter:description" content="Researcher and AI systems builder in Dhaka working on Bangla NLP, narrative economics and computational social science." />
     <meta name="twitter:image" content="https://ann.iam.bd/og-image.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/VT323-latin.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/glyphsmith/fonts/chakra-petch-600.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/glyphsmith/fonts/inter-400.woff2" />
@@ -90,13 +95,45 @@
     },
     {
       "@type": "WebSite",
+      "@id": "https://ann.iam.bd/#website",
       "name": "Ann Naser Nabil",
-      "url": "https://ann.iam.bd/"
+      "alternateName": "Forge OS: Ann Naser Nabil's research desktop",
+      "url": "https://ann.iam.bd/",
+      "description": "Ann Naser Nabil's research site (Chapter III of the Glyphsmith family): Bangla NLP, narrative economics and computational social science, shown as a retro UNIX desktop.",
+      "inLanguage": "en",
+      "author": { "@id": "https://glyphsmith.dev/#person" },
+      "publisher": { "@id": "https://glyphsmith.dev/#person" },
+      "isPartOf": { "@type": "WebSite", "@id": "https://glyphsmith.dev/#website", "url": "https://glyphsmith.dev/", "name": "Glyphsmith" }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://ann.iam.bd/#profile",
+      "url": "https://ann.iam.bd/",
+      "name": "Ann Naser Nabil | Researcher and AI Systems Builder · Bangla NLP",
+      "inLanguage": "en",
+      "isPartOf": { "@id": "https://ann.iam.bd/#website" },
+      "mainEntity": { "@id": "https://glyphsmith.dev/#person" },
+      "about": { "@id": "https://glyphsmith.dev/#person" },
+      "primaryImageOfPage": { "@type": "ImageObject", "url": "https://ann.iam.bd/og-image.png", "width": 1200, "height": 630 }
     }
   ]
 }
     </script>
+    <style>
+      /* Crawler and no-JS fallback inside #root: React replaces it on mount; JS users never see it. */
+      html.js #ssr { display: none; }
+      #ssr { box-sizing: border-box; height: 100%; overflow-y: auto; padding: 40px 20px; background: #0E1016; color: #EDE7DA; font: 16px/1.55 monospace; }
+      #ssr > div { max-width: 720px; margin: 0 auto; }
+      #ssr h1 { color: #FFB27A; font-size: 1.6em; border-bottom: 1px solid #3A4050; padding-bottom: .4em; margin: 0 0 .6em; }
+      #ssr h2 { color: #FFB27A; font-size: 1.2em; margin-top: 1.6em; }
+      #ssr a { color: #FFD27A; text-decoration: underline; }
+      #ssr p { margin: 0 0 1em; }
+      #ssr ul { margin: 0 0 1em; padding-left: 1.4em; }
+      #ssr li { margin: .3em 0; }
+      #ssr .k { color: #FFB27A; }
+    </style>
     <script>
+      document.documentElement.classList.add('js');
       try {
         var raw = localStorage.getItem('nabilos-system');
         if (raw) {
@@ -110,42 +147,93 @@
     <link rel="me" href="https://glyphsmith.dev/" />
   </head>
   <body>
-    <noscript>
-      <div style="max-width:640px;margin:40px auto;padding:0 20px;font-family:monospace;color:#EDE7DA;background:#0E1016;">
-        <h1 style="color:#FFB27A;font-size:1.6em;border-bottom:1px solid #3A4050;padding-bottom:0.4em;">Ann Naser Nabil</h1>
-        <p style="color:#FFB27A;"><strong>Researcher and AI systems builder</strong></p>
+    <div id="root">
+      <main id="ssr" class="ssr"><div>
+        <h1>Ann Naser Nabil</h1>
+        <p class="k"><strong>Researcher and AI systems builder · Dhaka, Bangladesh</strong></p>
         <p>I work on making AI understand low-resource languages — especially Bangla. My research spans multilingual LLMs, computational social science, and economic narrative analysis.</p>
-        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Focus Areas</h2>
+        <p>This is ann.iam.bd, Chapter III of the <a href="https://glyphsmith.dev/" rel="me">Glyphsmith</a> family: the research. With JavaScript on, it opens as Forge OS, a retro UNIX desktop where the research lives in files, windows and a terminal. This page is the plain-text version of the same desktop.</p>
+
+        <h2>About</h2>
+        <ul>
+          <li>MSc in Economics, Jahangirnagar University (2024–present, completing); BSc in Economics, Jahangirnagar University (2018–2024).</li>
+          <li>Lead Technical Architect at Doshomik IELTS (2026–present): built the first version end to end; MVP launched.</li>
+          <li>AI Engineer at B2G Soft.</li>
+          <li>Research Operation Lead at ResearchDen (Bangla NLP, with the ResearchDen team).</li>
+          <li>Maintainer of LILA Lab.</li>
+          <li>Before: Automation Operation Specialist at Khub Soja (Oct 2024–2026; 20+ n8n workflows, 10+ API integrations) and Data Science Intern at Somikoron AI (Jan–Jul 2024, remote; an NLP news recommendation system over 50K+ articles).</li>
+          <li>Writer: creative writer at Prothom Alo since 2014, and at Earki since 2018.</li>
+        </ul>
+
+        <h2>Research areas</h2>
         <ul>
           <li>Low-Resource Bangla NLP</li>
           <li>Multilingual LLMs</li>
           <li>Computational Social Science</li>
           <li>Economic Narrative Analysis</li>
         </ul>
-        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Selected Publications</h2>
+
+        <h2>Publications and papers</h2>
         <ul>
-          <li>BENI Global 10: economic news narratives in 10 languages (arXiv preprint, 2026)</li>
-          <li>Economic Narrative Indices and Media-Based Sentiment Measures: a systematic review (SSRN, 2026)</li>
-          <li>Does Institutional Quality Matter for Financial Development? (SAEC 2024, presented)</li>
+          <li><a href="https://research.glyphsmith.dev/beni-global-10">BENI Global 10: Multilingual Economic Narrative Corpus for the Global South</a> — arXiv preprint, <a href="https://arxiv.org/abs/2606.10225">arXiv:2606.10225</a> (2026). Economic news narratives in 10 languages, from 522,397 articles after filtering.</li>
+          <li><a href="https://research.glyphsmith.dev/economic-narrative-systematic-review">Economic Narrative Indices and Media-Based Sentiment Measures: A Systematic Review of Methodologies, Applications and Research Gaps (2007–2025)</a> — Published, <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6886558">SSRN</a> (2026).</li>
+          <li><a href="https://research.glyphsmith.dev/cb-sentilex">CB-SentiLex: An Auditable Weak-Supervision Framework for Central Bank Stance Detection with a Bangladesh Bank Benchmark</a> — In revision. <a href="https://github.com/Nabil0x/CB-Sentilex-Bengali">Code</a> · <a href="https://doi.org/10.5281/zenodo.21337423">Data</a></li>
+          <li><a href="https://research.glyphsmith.dev/narrative-inflation-nowcasting">Narrative-Based Inflation Nowcasting</a> — In revision.</li>
+          <li><a href="https://research.glyphsmith.dev/smaller-teachers-hate-speech">When Smaller Teachers Win: A Distillation-Quantization Pipeline for Efficient Hate Speech Detection in a Low-Resource Language, Bangla</a> — Under review. <a href="https://github.com/Nabil0x/BanglaHeteSpeech-DPQ">Code</a></li>
+          <li><a href="https://research.glyphsmith.dev/bangla-cyberbullying-detection">Efficient Multilabel Bangla Cyberbullying Detection: A Deployment-Aware Study of Knowledge Distillation and Structured Pruning</a> — Under review.</li>
+          <li><a href="https://research.glyphsmith.dev/bapc-advice-columns">Language-Aware Topic Modeling for Non-Latin Low-Resource Mental Health Corpora</a> — Preparing submission. <a href="https://github.com/Nabil0x/bengali-topic-modeling">Code</a> · <a href="https://doi.org/10.5281/zenodo.21481172">Data</a></li>
+          <li><a href="https://research.glyphsmith.dev/finfact-bd">FinFact-BD: A Benchmark for Bengali Financial Misinformation Detection</a> — In preparation. <a href="https://github.com/Nabil0x/FinFact-BD">Code</a></li>
+          <li><a href="https://research.glyphsmith.dev/beni-v1">BENI v1.0: A Harmonised Bangla News Dataset for Economic Narrative Measurement</a> — Dataset on <a href="https://huggingface.co/datasets/AnnNaserNabil/BENI_v1_0_A_Harmonised_Bangla_News_Dataset_for_Economic_Narrative_Measurement">Hugging Face</a> (2026): 1.47M Bangla articles, 2014–2024.</li>
+          <li><a href="https://research.glyphsmith.dev/institutional-quality-financial-development">Does Institutional Quality Matter for Financial Development? Evidence from Six Asian Emerging Economies</a> — Undergraduate thesis, Jahangirnagar University; presented at SAEC 2024 (7th SANEM Annual Economists Conference).</li>
         </ul>
-        <h2 style="color:#FFB27A;font-size:1.2em;margin-top:1.5em;">Links</h2>
+
+        <h2>Datasets</h2>
         <ul>
-          <li><a href="https://glyphsmith.dev/" rel="me" style="color:#FFD27A;text-decoration:underline;">Glyphsmith</a> — my research &amp; engineering practice</li>
-          <li><a href="https://nabil.iam.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.iam.bd</a> — blog</li>
-          <li><a href="https://nabil.ami.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.ami.bd</a> — automation portfolio</li>
-          <li><a href="https://nabil.dev.bd/" rel="me" style="color:#FFD27A;text-decoration:underline;">nabil.dev.bd</a> — engineering notebook</li>
-          <li><a href="https://ubermensch.is-a.dev/" rel="me" style="color:#FFD27A;text-decoration:underline;">ubermensch.is-a.dev</a> — writing & projects</li>
-          <li><a href="https://ann-naser-nabil.github.io/" rel="me" style="color:#FFD27A;text-decoration:underline;">ann-naser-nabil.github.io</a> — academic site</li>
-          <li><a href="https://github.com/nabil0x" style="color:#FFD27A;text-decoration:underline;">GitHub</a></li>
-          <li><a href="https://www.linkedin.com/in/ann-naser-nabil" style="color:#FFD27A;text-decoration:underline;">LinkedIn</a></li>
-          <li><a href="https://x.com/ann_naser" style="color:#FFD27A;text-decoration:underline;">X (Twitter)</a></li>
-          <li><a href="https://scholar.google.com/citations?user=QtwobpUAAAAJ" style="color:#FFD27A;text-decoration:underline;">Google Scholar</a></li>
-          <li><a href="https://orcid.org/0009-0006-3561-045X" style="color:#FFD27A;text-decoration:underline;">ORCID</a></li>
-          <li><a href="mailto:ann.n.nabil@gmail.com" style="color:#FFD27A;text-decoration:underline;">ann.n.nabil@gmail.com</a></li>
+          <li>BENI v1.0 — harmonised Bangla news dataset, 1.47M articles, 2014–2024 (Hugging Face: AnnNaserNabil/BENI_v1_0).</li>
+          <li>BENI Global 10 — 10 languages, 522,397 articles after filtering (arXiv:2606.10225).</li>
+          <li>CB-SentiLex — Bangladesh Bank stance benchmark, 7,432 sentences (in revision; Zenodo 10.5281/zenodo.21337423).</li>
+          <li>Moner Janala — Bengali mental-health advice columns (Zenodo 10.5281/zenodo.21481172).</li>
+          <li>FinFact-BD — Bengali financial misinformation benchmark (in preparation; GitHub nabil0x/FinFact-BD).</li>
+          <li>Bengali distress detection — multi-label, with severity flags (in progress; not yet released).</li>
         </ul>
-      </div>
-    </noscript>
-    <div id="root"></div>
+
+        <h2>Projects</h2>
+        <ul>
+          <li><a href="https://pypi.org/project/automlbench/">AutoMLBench</a> — automated ML model benchmarking framework (Python, on PyPI). <a href="https://github.com/nabil0x/automlbench">Code</a></li>
+          <li><a href="https://pypi.org/project/tidyflow/">TidyFlow</a> — lightweight data preprocessing toolbox (Python, on PyPI). <a href="https://github.com/nabil0x/TidyFlow">Code</a></li>
+          <li><a href="https://pypi.org/project/fireviz/">FireViz</a> — fast and simple data visualization library (Python, on PyPI).</li>
+          <li><a href="https://github.com/nabil0x/news_aggregator">NLP news recommendation</a> — an NLP-based news recommendation system.</li>
+          <li><a href="https://github.com/nabil0x/Ai-Powered-Disease-Prediction-with-drug-recommendation">Disease Predictor</a> — AI-powered disease prediction.</li>
+          <li><a href="https://github.com/nabil0x/Watch-movies-based-on-current-mood-Genre-or-Specific-era">Movie Recommender</a> — an intelligent movie recommendation engine.</li>
+        </ul>
+        <p>More tools and products: <a href="https://tools.glyphsmith.dev/">tools.glyphsmith.dev</a>. All research: <a href="https://research.glyphsmith.dev/">research.glyphsmith.dev</a>.</p>
+
+        <h2>Blog</h2>
+        <ul>
+          <li><a href="/blog/beni-story/">The Story Behind BENI</a> — why is all economic NLP research about English? BENI v1.0 is a harmonised Bangla news dataset of 1.47M articles; BENI Global 10 extends it to 10 languages.</li>
+          <li><a href="/blog/hello-world/">Hello, World</a> — welcome to my digital garden, where I write about NLP, economics, automation, and building things that matter.</li>
+          <li><a href="/blog/">All posts</a></li>
+        </ul>
+
+        <h2>Contact and links</h2>
+        <ul>
+          <li>Email: <a href="mailto:ann.n.nabil@gmail.com">ann.n.nabil@gmail.com</a></li>
+          <li><a href="https://glyphsmith.dev/" rel="me">Glyphsmith</a> — my research &amp; engineering practice</li>
+          <li><a href="https://nabil.iam.bd/" rel="me">nabil.iam.bd</a> — blog</li>
+          <li><a href="https://nabil.ami.bd/" rel="me">nabil.ami.bd</a> — automation portfolio</li>
+          <li><a href="https://nabil.dev.bd/" rel="me">nabil.dev.bd</a> — engineering notebook</li>
+          <li><a href="https://ubermensch.is-a.dev/" rel="me">ubermensch.is-a.dev</a> — writing &amp; projects</li>
+          <li><a href="https://ann-naser-nabil.github.io/" rel="me">ann-naser-nabil.github.io</a> — academic site</li>
+          <li><a href="https://github.com/nabil0x">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ann-naser-nabil">LinkedIn</a></li>
+          <li><a href="https://x.com/ann_naser">X (Twitter)</a></li>
+          <li><a href="https://scholar.google.com/citations?user=QtwobpUAAAAJ">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0006-3561-045X">ORCID</a></li>
+          <li><a href="https://huggingface.co/AnnNaserNabil">Hugging Face</a></li>
+          <li><a href="https://arxiv.org/search/?query=Ann+Naser+Nabil">arXiv</a></li>
+        </ul>
+      </div></main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
