@@ -687,14 +687,14 @@ Create `public/blog/<slug>/index.html`:
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Post Title — Ann Naser Nabil</title>
+    <title>Post Title | Ann Naser Nabil</title>
     <meta name="description" content="2-4 sentence description for search results." />
     <meta name="author" content="Ann Naser Nabil" />
     <link rel="canonical" href="https://ann.iam.bd/blog/<slug>/" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="Post Title — Ann Naser Nabil" />
+    <meta property="og:title" content="Post Title | Ann Naser Nabil" />
     <meta property="og:description" content="Same description as above." />
     <meta property="og:image" content="https://ann.iam.bd/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -713,7 +713,7 @@ Create `public/blog/<slug>/index.html`:
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@ann_naser" />
     <meta name="twitter:creator" content="@ann_naser" />
-    <meta name="twitter:title" content="Post Title — Ann Naser Nabil" />
+    <meta name="twitter:title" content="Post Title | Ann Naser Nabil" />
     <meta name="twitter:description" content="Same description as above." />
     <meta name="twitter:image" content="https://ann.iam.bd/og-image.png" />
     <meta name="twitter:image:alt" content="Ann Naser Nabil - NLP Researcher & AI Engineer" />
